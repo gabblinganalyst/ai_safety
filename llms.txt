@@ -1,0 +1,35 @@
+# AI Safety
+
+> A collection of metadata for AI safety courses, research papers and blog posts.
+
+Updated: 2026-12-22 15:32:04 SGT
+Academic institutions: 45
+Verified offerings: 49
+Coverage gaps: 2
+Research papers: 0
+Blog posts: 0
+
+## Machine-Readable Endpoints
+
+- [Organizations JSON](https://gabblinganalyst.github.io/ai_safety/data/organizations.json)
+- [Courses JSON](https://gabblinganalyst.github.io/ai_safety/data/courses.json)
+- [Research Papers JSON](https://gabblinganalyst.github.io/ai_safety/data/papers.json)
+- [Blog Posts JSON](https://gabblinganalyst.github.io/ai_safety/data/blogs.json)
+- [Atom 1.0 Feed](https://gabblinganalyst.github.io/ai_safety/feed.xml)
+- [Human Index](https://gabblinganalyst.github.io/ai_safety/)
+
+## 7-Value Course Type Enum
+
+- Non-Executive — Graded Course
+- Non-Executive — Pass/Fail Course
+- Non-Executive — Student Fellowship
+- Non-Executive — Institutional Initiative / Hub
+- Executive — Graded Course
+- Executive — Pass/Fail Course
+- Executive — Non-Credit Workshop
+
+## Ranking Sources
+
+- undergraduate: U.S. News Best Undergraduate CS Programs; Niche Best Colleges for CS in America
+- graduate: U.S. News Best CS Schools; Times Higher Education (THE) World University Rankings by Subject (CS — US); QS World University Rankings by Subject (CS — US)
+- phd_research: CSRankings (USA); CRA Taulbee Survey / NSF HERD

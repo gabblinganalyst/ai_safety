@@ -1,0 +1,969 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at_sgt": "2026-12-22 15:32:04",
+  "total_organizations": 48,
+  "allowed_org_types": [
+    "academic",
+    "commercial_lab",
+    "nonprofit_hub"
+  ],
+  "ranking_sources": {
+    "undergraduate": [
+      "U.S. News Best Undergraduate CS Programs",
+      "Niche Best Colleges for CS in America"
+    ],
+    "graduate": [
+      "U.S. News Best CS Schools",
+      "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+      "QS World University Rankings by Subject (CS — US)"
+    ],
+    "phd_research": [
+      "CSRankings (USA)",
+      "CRA Taulbee Survey / NSF HERD"
+    ]
+  },
+  "organizations": [
+    {
+      "org_id": "arizona-state-university",
+      "canonical_name": "Arizona State University",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://www.asu.edu/",
+      "aliases": [
+        "Arizona State University"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "boston-university",
+      "canonical_name": "Boston University",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://www.bu.edu/",
+      "aliases": [
+        "Boston University"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "brown-university",
+      "canonical_name": "Brown University",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://www.brown.edu/",
+      "aliases": [
+        "Brown University"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "caltech",
+      "canonical_name": "Caltech",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://www.caltech.edu/",
+      "aliases": [
+        "Caltech"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "carnegie-mellon-university",
+      "canonical_name": "Carnegie Mellon University",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://www.cmu.edu/",
+      "aliases": [
+        "Carnegie Mellon University"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "columbia-university",
+      "canonical_name": "Columbia University",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://www.columbia.edu/",
+      "aliases": [
+        "Columbia University"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "cornell-university",
+      "canonical_name": "Cornell University",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://www.cornell.edu/",
+      "aliases": [
+        "Cornell University"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "duke-university",
+      "canonical_name": "Duke University",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://www.duke.edu/",
+      "aliases": [
+        "Duke University"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "george-mason-university",
+      "canonical_name": "George Mason University",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://www.gmu.edu/",
+      "aliases": [
+        "George Mason University"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "georgia-institute-of-technology",
+      "canonical_name": "Georgia Institute of Technology",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://www.gatech.edu/",
+      "aliases": [
+        "Georgia Institute of Technology"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "harvard-university",
+      "canonical_name": "Harvard University",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://www.harvard.edu/",
+      "aliases": [
+        "Harvard University"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "indiana-university-bloomington",
+      "canonical_name": "Indiana University Bloomington",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://bloomington.iu.edu/",
+      "aliases": [
+        "Indiana University Bloomington"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "johns-hopkins-university",
+      "canonical_name": "Johns Hopkins University",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://www.jhu.edu/",
+      "aliases": [
+        "Johns Hopkins University"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "mit",
+      "canonical_name": "MIT",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://www.mit.edu/",
+      "aliases": [
+        "MIT"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "new-york-university",
+      "canonical_name": "New York University",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://www.nyu.edu/",
+      "aliases": [
+        "New York University"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "north-carolina-state-university",
+      "canonical_name": "North Carolina State University",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://www.ncsu.edu/",
+      "aliases": [
+        "North Carolina State University"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "northeastern-university",
+      "canonical_name": "Northeastern University",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://www.northeastern.edu/",
+      "aliases": [
+        "Northeastern University"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "northwestern-university",
+      "canonical_name": "Northwestern University",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://www.northwestern.edu/",
+      "aliases": [
+        "Northwestern University"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "ohio-state-university",
+      "canonical_name": "Ohio State University",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://www.osu.edu/",
+      "aliases": [
+        "Ohio State University"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "pennsylvania-state-university",
+      "canonical_name": "Pennsylvania State University",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://www.psu.edu/",
+      "aliases": [
+        "Pennsylvania State University"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "princeton-university",
+      "canonical_name": "Princeton University",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://www.princeton.edu/",
+      "aliases": [
+        "Princeton University"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "purdue-university",
+      "canonical_name": "Purdue University",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://www.purdue.edu/",
+      "aliases": [
+        "Purdue University"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "rice-university",
+      "canonical_name": "Rice University",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://www.rice.edu/",
+      "aliases": [
+        "Rice University"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "stanford-university",
+      "canonical_name": "Stanford University",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://www.stanford.edu/",
+      "aliases": [
+        "Stanford University"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "stony-brook-university",
+      "canonical_name": "Stony Brook University",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://www.stonybrook.edu/",
+      "aliases": [
+        "Stony Brook University"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "uc-berkeley",
+      "canonical_name": "UC Berkeley",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://www.berkeley.edu/",
+      "aliases": [
+        "UC Berkeley"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "uc-irvine",
+      "canonical_name": "UC Irvine",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://uci.edu/",
+      "aliases": [
+        "UC Irvine"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "uc-riverside",
+      "canonical_name": "UC Riverside",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://www.ucr.edu/",
+      "aliases": [
+        "UC Riverside"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "uc-san-diego",
+      "canonical_name": "UC San Diego",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://ucsd.edu/",
+      "aliases": [
+        "UC San Diego"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "uc-santa-barbara",
+      "canonical_name": "UC Santa Barbara",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://www.ucsb.edu/",
+      "aliases": [
+        "UC Santa Barbara"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "ucla",
+      "canonical_name": "UCLA",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://www.ucla.edu/",
+      "aliases": [
+        "UCLA"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "unc-chapel-hill",
+      "canonical_name": "UNC Chapel Hill",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://www.unc.edu/",
+      "aliases": [
+        "UNC Chapel Hill"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "university-of-chicago",
+      "canonical_name": "University of Chicago",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://www.uchicago.edu/",
+      "aliases": [
+        "University of Chicago"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "university-of-colorado-boulder",
+      "canonical_name": "University of Colorado Boulder",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://www.colorado.edu/",
+      "aliases": [
+        "University of Colorado Boulder"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "university-of-illinois-urbana-champaign",
+      "canonical_name": "University of Illinois Urbana-Champaign",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://illinois.edu/",
+      "aliases": [
+        "University of Illinois Urbana-Champaign"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "university-of-maryland-college-park",
+      "canonical_name": "University of Maryland – College Park",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://umd.edu/",
+      "aliases": [
+        "University of Maryland – College Park"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "university-of-massachusetts-amherst",
+      "canonical_name": "University of Massachusetts Amherst",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://www.umass.edu/",
+      "aliases": [
+        "University of Massachusetts Amherst"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "university-of-michigan-ann-arbor",
+      "canonical_name": "University of Michigan – Ann Arbor",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://umich.edu/",
+      "aliases": [
+        "University of Michigan – Ann Arbor"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "university-of-pennsylvania",
+      "canonical_name": "University of Pennsylvania",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://www.upenn.edu/",
+      "aliases": [
+        "University of Pennsylvania"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "university-of-southern-california",
+      "canonical_name": "University of Southern California",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://www.usc.edu/",
+      "aliases": [
+        "University of Southern California"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "university-of-texas-at-austin",
+      "canonical_name": "University of Texas at Austin",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://www.utexas.edu/",
+      "aliases": [
+        "University of Texas at Austin"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "university-of-washington",
+      "canonical_name": "University of Washington",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://www.washington.edu/",
+      "aliases": [
+        "University of Washington"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "university-of-wisconsin-madison",
+      "canonical_name": "University of Wisconsin – Madison",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://www.wisc.edu/",
+      "aliases": [
+        "University of Wisconsin – Madison"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "virginia-tech",
+      "canonical_name": "Virginia Tech",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://www.vt.edu/",
+      "aliases": [
+        "Virginia Tech"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "yale-university",
+      "canonical_name": "Yale University",
+      "org_type": "academic",
+      "country_iso": "US",
+      "official_url": "https://www.yale.edu/",
+      "aliases": [
+        "Yale University"
+      ],
+      "ranking_sources": [
+        "U.S. News Best Undergraduate CS Programs",
+        "Niche Best Colleges for CS in America",
+        "U.S. News Best CS Schools",
+        "Times Higher Education (THE) World University Rankings by Subject (CS — US)",
+        "QS World University Rankings by Subject (CS — US)",
+        "CSRankings (USA)",
+        "CRA Taulbee Survey / NSF HERD"
+      ],
+      "phase": 1
+    },
+    {
+      "org_id": "anthropic",
+      "canonical_name": "Anthropic",
+      "org_type": "commercial_lab",
+      "country_iso": "US",
+      "official_url": "https://www.anthropic.com/",
+      "aliases": [
+        "Anthropic",
+        "Anthropic PBC"
+      ],
+      "ranking_sources": [],
+      "phase": 3
+    },
+    {
+      "org_id": "google-deepmind",
+      "canonical_name": "Google / Google DeepMind",
+      "org_type": "commercial_lab",
+      "country_iso": "US",
+      "official_url": "https://deepmind.google/",
+      "aliases": [
+        "Google DeepMind",
+        "DeepMind",
+        "Google Research",
+        "Google",
+        "Alphabet"
+      ],
+      "ranking_sources": [],
+      "phase": 3
+    },
+    {
+      "org_id": "openai",
+      "canonical_name": "OpenAI",
+      "org_type": "commercial_lab",
+      "country_iso": "US",
+      "official_url": "https://openai.com/",
+      "aliases": [
+        "OpenAI",
+        "OpenAI LP"
+      ],
+      "ranking_sources": [],
+      "phase": 3
+    }
+  ]
+}

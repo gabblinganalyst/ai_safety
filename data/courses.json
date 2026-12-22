@@ -1,0 +1,948 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at_sgt": "2026-12-22 15:32:04",
+  "total_rows": 51,
+  "total_verified_offerings": 49,
+  "allowed_course_types": [
+    "Non-Executive — Graded Course",
+    "Non-Executive — Pass/Fail Course",
+    "Non-Executive — Student Fellowship",
+    "Non-Executive — Institutional Initiative / Hub",
+    "Executive — Graded Course",
+    "Executive — Pass/Fail Course",
+    "Executive — Non-Credit Workshop"
+  ],
+  "courses": [
+    {
+      "course_uid": "crs_7235d92084c6",
+      "org_id": "arizona-state-university",
+      "organization_name": "Arizona State University",
+      "course_name": "ASU Artificial Intelligence Initiative",
+      "course_number": null,
+      "course_type": "Non-Executive — Institutional Initiative / Hub",
+      "syllabus_url": null,
+      "website_url": "https://ai.asu.edu/",
+      "organization_url": "https://www.asu.edu/",
+      "availability_status": "no_public_syllabus",
+      "status_note": "Campus initiative hub",
+      "safety_topics": [
+        "Institutional Hub & Initiatives"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_54295174a100",
+      "org_id": "boston-university",
+      "organization_name": "Boston University",
+      "course_name": "AI Safety & Alignment at Boston University (AISA)",
+      "course_number": null,
+      "course_type": "Non-Executive — Student Fellowship",
+      "syllabus_url": "https://buaisa.org/",
+      "website_url": "https://buaisa.org/",
+      "organization_url": "https://www.bu.edu/",
+      "availability_status": "active",
+      "status_note": "",
+      "safety_topics": [
+        "Alignment & Foundations"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_1894cee7ff36",
+      "org_id": "brown-university",
+      "organization_name": "Brown University",
+      "course_name": "Brown AI Safety Team (BAIST) Fellowships",
+      "course_number": null,
+      "course_type": "Non-Executive — Student Fellowship",
+      "syllabus_url": "https://www.baist.ai/",
+      "website_url": "https://www.baist.ai/",
+      "organization_url": "https://www.brown.edu/",
+      "availability_status": "active",
+      "status_note": "",
+      "safety_topics": [
+        "Alignment & Foundations"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_4be5e021f6c3",
+      "org_id": "caltech",
+      "organization_name": "Caltech",
+      "course_name": "AI for Security Professionals: LLM Threats & Defense",
+      "course_number": "AI4SP-Custom",
+      "course_type": "Executive — Pass/Fail Course",
+      "syllabus_url": "https://ctme.caltech.edu/ai-security-llm-threats-training-custom.html",
+      "website_url": "https://ctme.caltech.edu/organizations/artificial-intelligence.html",
+      "organization_url": "https://www.caltech.edu/",
+      "availability_status": "active",
+      "status_note": "",
+      "safety_topics": [
+        "LLM Security & Red-Teaming"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_7b60ab3989a3",
+      "org_id": "carnegie-mellon-university",
+      "organization_name": "Carnegie Mellon University",
+      "course_name": "Embodied Artificial Intelligence Safety",
+      "course_number": "16-886",
+      "course_type": "Non-Executive — Graded Course",
+      "syllabus_url": "https://abajcsy.github.io/embodied-ai-safety/",
+      "website_url": "https://abajcsy.github.io/embodied-ai-safety/",
+      "organization_url": "https://www.cmu.edu/",
+      "availability_status": "active",
+      "status_note": "",
+      "safety_topics": [
+        "Embodied & Robotics Safety"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_a9c3edffb687",
+      "org_id": "columbia-university",
+      "organization_name": "Columbia University",
+      "course_name": "AI Alignment Fellowships (CAIAC)",
+      "course_number": null,
+      "course_type": "Non-Executive — Student Fellowship",
+      "syllabus_url": "https://www.cualignment.org/",
+      "website_url": "https://www.cualignment.org/",
+      "organization_url": "https://www.columbia.edu/",
+      "availability_status": "active",
+      "status_note": "",
+      "safety_topics": [
+        "Alignment & Foundations"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_74cf59422136",
+      "org_id": "columbia-university",
+      "organization_name": "Columbia University",
+      "course_name": "AI Safety, Ethics, and Policy",
+      "course_number": "COMS W3995 (Archived, Sp18)",
+      "course_type": "Non-Executive — Graded Course",
+      "syllabus_url": null,
+      "website_url": null,
+      "organization_url": "https://www.columbia.edu/",
+      "availability_status": "archived",
+      "status_note": "Archived, Sp18; no active public syllabus or course site",
+      "safety_topics": [
+        "Alignment & Foundations",
+        "Governance, Ethics & Policy"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_5429ca79b5d4",
+      "org_id": "cornell-university",
+      "organization_name": "Cornell University",
+      "course_name": "Intro to AI Safety & Alignment",
+      "course_number": "CS 1998",
+      "course_type": "Non-Executive — Pass/Fail Course",
+      "syllabus_url": "https://www.cornell-aia.org/programs/cs1998",
+      "website_url": "https://classes.cornell.edu/browse/roster/FA26/class/CS/1998",
+      "organization_url": "https://www.cornell.edu/",
+      "availability_status": "active",
+      "status_note": "",
+      "safety_topics": [
+        "Alignment & Foundations"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_aecd038f07cf",
+      "org_id": "duke-university",
+      "organization_name": "Duke University",
+      "course_name": "Duke Effective Altruism AI Safety Fellowship",
+      "course_number": null,
+      "course_type": "Non-Executive — Student Fellowship",
+      "syllabus_url": "https://www.dukeea.org/",
+      "website_url": "https://www.dukeea.org/",
+      "organization_url": "https://www.duke.edu/",
+      "availability_status": "active",
+      "status_note": "",
+      "safety_topics": [
+        "Alignment & Foundations"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_a129d9845cc5",
+      "org_id": "george-mason-university",
+      "organization_name": "George Mason University",
+      "course_name": "AI Safety and Governance Club Fellowships",
+      "course_number": null,
+      "course_type": "Non-Executive — Student Fellowship",
+      "syllabus_url": "https://www.gmuts.org/",
+      "website_url": "https://www.gmuts.org/",
+      "organization_url": "https://www.gmu.edu/",
+      "availability_status": "active",
+      "status_note": "",
+      "safety_topics": [
+        "Alignment & Foundations",
+        "Governance, Ethics & Policy"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_85cd569565d3",
+      "org_id": "georgia-institute-of-technology",
+      "organization_name": "Georgia Institute of Technology",
+      "course_name": "AI Safety Initiative (AISI) Fellowships",
+      "course_number": null,
+      "course_type": "Non-Executive — Student Fellowship",
+      "syllabus_url": "https://www.aisi.dev/",
+      "website_url": "https://www.aisi.dev/",
+      "organization_url": "https://www.gatech.edu/",
+      "availability_status": "active",
+      "status_note": "",
+      "safety_topics": [
+        "Alignment & Foundations",
+        "Institutional Hub & Initiatives"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_fdf2d542bae2",
+      "org_id": "harvard-university",
+      "organization_name": "Harvard University",
+      "course_name": "AI Safety",
+      "course_number": "CS 2881 / CS 2881R",
+      "course_type": "Non-Executive — Graded Course",
+      "syllabus_url": "https://boazbk.github.io/mltheoryseminar/",
+      "website_url": "https://boazbk.github.io/mltheoryseminar/",
+      "organization_url": "https://www.harvard.edu/",
+      "availability_status": "active",
+      "status_note": "",
+      "safety_topics": [
+        "Alignment & Foundations"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_8d44e4a9899f",
+      "org_id": "indiana-university-bloomington",
+      "organization_name": "Indiana University Bloomington",
+      "course_name": "IU Artificial Intelligence Initiatives",
+      "course_number": null,
+      "course_type": "Non-Executive — Institutional Initiative / Hub",
+      "syllabus_url": null,
+      "website_url": "https://ai.iu.edu/",
+      "organization_url": "https://bloomington.iu.edu/",
+      "availability_status": "no_public_syllabus",
+      "status_note": "Campus initiative hub",
+      "safety_topics": [
+        "Institutional Hub & Initiatives"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_547200f8325b",
+      "org_id": "johns-hopkins-university",
+      "organization_name": "Johns Hopkins University",
+      "course_name": "AI Safety & Biosecurity at Hopkins (ASBS)",
+      "course_number": null,
+      "course_type": "Non-Executive — Student Fellowship",
+      "syllabus_url": "https://www.jhuasbs.com/",
+      "website_url": "https://www.jhuasbs.com/",
+      "organization_url": "https://www.jhu.edu/",
+      "availability_status": "active",
+      "status_note": "",
+      "safety_topics": [
+        "Alignment & Foundations",
+        "Biosecurity & Frontier Risks",
+        "LLM Security & Red-Teaming"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_ebb7dd710df3",
+      "org_id": "johns-hopkins-university",
+      "organization_name": "Johns Hopkins University",
+      "course_name": "AI Safety, Alignment, & Governance",
+      "course_number": "EN.601.669",
+      "course_type": "Non-Executive — Graded Course",
+      "syllabus_url": null,
+      "website_url": null,
+      "organization_url": "https://www.jhu.edu/",
+      "availability_status": "no_public_syllabus",
+      "status_note": "JHU SIS / Semester.ly; no public syllabus",
+      "safety_topics": [
+        "Alignment & Foundations",
+        "Governance, Ethics & Policy"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_67fa053cd634",
+      "org_id": "mit",
+      "organization_name": "MIT",
+      "course_name": "AI Safety Fundamentals (MAIA)",
+      "course_number": null,
+      "course_type": "Non-Executive — Student Fellowship",
+      "syllabus_url": "https://mitaialignment.org",
+      "website_url": "https://mitaialignment.org",
+      "organization_url": "https://www.mit.edu/",
+      "availability_status": "active",
+      "status_note": "",
+      "safety_topics": [
+        "Alignment & Foundations"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_c5819197e1b4",
+      "org_id": "mit",
+      "organization_name": "MIT",
+      "course_name": "AI, Decision Making, and Society",
+      "course_number": "6.3950 / 6.3952",
+      "course_type": "Non-Executive — Graded Course",
+      "syllabus_url": null,
+      "website_url": "https://catalog.mit.edu/subjects/6/",
+      "organization_url": "https://www.mit.edu/",
+      "availability_status": "no_public_syllabus",
+      "status_note": "MIT Canvas; no public syllabus",
+      "safety_topics": [
+        "Governance, Ethics & Policy"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_6f4d6c148e11",
+      "org_id": "new-york-university",
+      "organization_name": "New York University",
+      "course_name": "NYU AI Safety Association",
+      "course_number": null,
+      "course_type": "Non-Executive — Student Fellowship",
+      "syllabus_url": "https://nyuaisafety.org",
+      "website_url": "https://nyuaisafety.org",
+      "organization_url": "https://www.nyu.edu/",
+      "availability_status": "active",
+      "status_note": "",
+      "safety_topics": [
+        "Alignment & Foundations"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_37f9f07ee208",
+      "org_id": "north-carolina-state-university",
+      "organization_name": "North Carolina State University",
+      "course_name": "No verified standalone public AI Safety course/fellowship URL found",
+      "course_number": null,
+      "course_type": null,
+      "syllabus_url": null,
+      "website_url": null,
+      "organization_url": "https://www.ncsu.edu/",
+      "availability_status": "coverage_gap",
+      "status_note": "No verified standalone public AI Safety course/fellowship URL found",
+      "safety_topics": [],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_9a54171f779c",
+      "org_id": "northeastern-university",
+      "organization_name": "Northeastern University",
+      "course_name": "NU AI Safety Fellowships",
+      "course_number": null,
+      "course_type": "Non-Executive — Student Fellowship",
+      "syllabus_url": "https://nuaisafety.com/",
+      "website_url": "https://nuaisafety.com/",
+      "organization_url": "https://www.northeastern.edu/",
+      "availability_status": "active",
+      "status_note": "",
+      "safety_topics": [
+        "Alignment & Foundations"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_0ba8d66d92f2",
+      "org_id": "northwestern-university",
+      "organization_name": "Northwestern University",
+      "course_name": "Northwestern AI Safety & Governance Group (NUAISG)",
+      "course_number": null,
+      "course_type": "Non-Executive — Student Fellowship",
+      "syllabus_url": "https://nuais.org",
+      "website_url": "https://nuais.org",
+      "organization_url": "https://www.northwestern.edu/",
+      "availability_status": "active",
+      "status_note": "",
+      "safety_topics": [
+        "Alignment & Foundations",
+        "Governance, Ethics & Policy"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_809b1f86cfd1",
+      "org_id": "ohio-state-university",
+      "organization_name": "Ohio State University",
+      "course_name": "AI at Ohio State (Responsible AI & Fluency)",
+      "course_number": null,
+      "course_type": "Non-Executive — Institutional Initiative / Hub",
+      "syllabus_url": null,
+      "website_url": "https://ai.osu.edu/",
+      "organization_url": "https://www.osu.edu/",
+      "availability_status": "no_public_syllabus",
+      "status_note": "Campus initiative hub",
+      "safety_topics": [
+        "Institutional Hub & Initiatives",
+        "Trustworthy & Robust ML"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_bb79d523bce3",
+      "org_id": "pennsylvania-state-university",
+      "organization_name": "Pennsylvania State University",
+      "course_name": "No verified standalone public AI Safety course/fellowship URL found",
+      "course_number": null,
+      "course_type": null,
+      "syllabus_url": null,
+      "website_url": null,
+      "organization_url": "https://www.psu.edu/",
+      "availability_status": "coverage_gap",
+      "status_note": "No verified standalone public AI Safety course/fellowship URL found",
+      "safety_topics": [],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_d7a1989ce7b0",
+      "org_id": "princeton-university",
+      "organization_name": "Princeton University",
+      "course_name": "AI Safety & Alignment",
+      "course_number": "COS 597Q",
+      "course_type": "Non-Executive — Graded Course",
+      "syllabus_url": "https://sites.google.com/view/cos598aisafety/",
+      "website_url": "https://sites.google.com/view/cos598aisafety/",
+      "organization_url": "https://www.princeton.edu/",
+      "availability_status": "active",
+      "status_note": "",
+      "safety_topics": [
+        "Alignment & Foundations"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_ad5b801b4ada",
+      "org_id": "purdue-university",
+      "organization_name": "Purdue University",
+      "course_name": "AI Safety Purdue Seminars & Technical Program",
+      "course_number": null,
+      "course_type": "Non-Executive — Student Fellowship",
+      "syllabus_url": "https://aispurdue.org",
+      "website_url": "https://aispurdue.org",
+      "organization_url": "https://www.purdue.edu/",
+      "availability_status": "active",
+      "status_note": "",
+      "safety_topics": [
+        "Alignment & Foundations"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_076f0d16a72d",
+      "org_id": "rice-university",
+      "organization_name": "Rice University",
+      "course_name": "Responsible AI / AI Rice Hub",
+      "course_number": null,
+      "course_type": "Non-Executive — Institutional Initiative / Hub",
+      "syllabus_url": null,
+      "website_url": "https://responsibleai.rice.edu/",
+      "organization_url": "https://www.rice.edu/",
+      "availability_status": "no_public_syllabus",
+      "status_note": "Campus hub & guidelines",
+      "safety_topics": [
+        "Institutional Hub & Initiatives",
+        "Trustworthy & Robust ML"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_06f8493bf61d",
+      "org_id": "stanford-university",
+      "organization_name": "Stanford University",
+      "course_name": "Introduction to AI Safety",
+      "course_number": "CS 120",
+      "course_type": "Non-Executive — Graded Course",
+      "syllabus_url": "https://web.stanford.edu/class/cs120/",
+      "website_url": "https://stanford-cs120.github.io/fall2026/",
+      "organization_url": "https://www.stanford.edu/",
+      "availability_status": "active",
+      "status_note": "",
+      "safety_topics": [
+        "Alignment & Foundations"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_8630b2bce2ed",
+      "org_id": "stanford-university",
+      "organization_name": "Stanford University",
+      "course_name": "Seminar on AI Safety",
+      "course_number": "CS 521",
+      "course_type": "Non-Executive — Pass/Fail Course",
+      "syllabus_url": "https://cs521.stanford.edu/speaker-schedule-2025/",
+      "website_url": "https://cs521.stanford.edu/",
+      "organization_url": "https://www.stanford.edu/",
+      "availability_status": "active",
+      "status_note": "",
+      "safety_topics": [
+        "Alignment & Foundations"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_1a061e349853",
+      "org_id": "stony-brook-university",
+      "organization_name": "Stony Brook University",
+      "course_name": "AI Innovation Institute (AI3)",
+      "course_number": null,
+      "course_type": "Non-Executive — Institutional Initiative / Hub",
+      "syllabus_url": null,
+      "website_url": "https://ai.stonybrook.edu/",
+      "organization_url": "https://www.stonybrook.edu/",
+      "availability_status": "no_public_syllabus",
+      "status_note": "Institute portal",
+      "safety_topics": [
+        "Institutional Hub & Initiatives"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_d6acfd5ffe52",
+      "org_id": "uc-berkeley",
+      "organization_name": "UC Berkeley",
+      "course_name": "Intro to AI Safety DeCal (BASIS)",
+      "course_number": "CS 198 (DeCal)",
+      "course_type": "Non-Executive — Pass/Fail Course",
+      "syllabus_url": "https://berkeleyaisafety.com/programs/",
+      "website_url": "https://berkeleyaisafety.com",
+      "organization_url": "https://www.berkeley.edu/",
+      "availability_status": "active",
+      "status_note": "",
+      "safety_topics": [
+        "Alignment & Foundations"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_9923aefbb582",
+      "org_id": "uc-berkeley",
+      "organization_name": "UC Berkeley",
+      "course_name": "Understanding LLMs & AI Safety",
+      "course_number": "CS 194 / CS 294-267",
+      "course_type": "Non-Executive — Graded Course",
+      "syllabus_url": "https://rdi.berkeley.edu/understanding_llms/s24",
+      "website_url": "https://classes.berkeley.edu/content/2024-spring-compsci-294-267-lec-267",
+      "organization_url": "https://www.berkeley.edu/",
+      "availability_status": "active",
+      "status_note": "",
+      "safety_topics": [
+        "Alignment & Foundations",
+        "LLM Security & Red-Teaming"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_8dec71c11f67",
+      "org_id": "uc-irvine",
+      "organization_name": "UC Irvine",
+      "course_name": "AI Safety Collective at Irvine",
+      "course_number": null,
+      "course_type": "Non-Executive — Student Fellowship",
+      "syllabus_url": "https://aisafetyuci.org/",
+      "website_url": "https://aisafetyuci.org/",
+      "organization_url": "https://uci.edu/",
+      "availability_status": "active",
+      "status_note": "",
+      "safety_topics": [
+        "Alignment & Foundations"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_d9f0b5c5fdb7",
+      "org_id": "uc-riverside",
+      "organization_name": "UC Riverside",
+      "course_name": "RAISE Institute (Trustworthy AI)",
+      "course_number": null,
+      "course_type": "Non-Executive — Institutional Initiative / Hub",
+      "syllabus_url": null,
+      "website_url": "https://raise.ucr.edu/",
+      "organization_url": "https://www.ucr.edu/",
+      "availability_status": "no_public_syllabus",
+      "status_note": "Institute portal",
+      "safety_topics": [
+        "Institutional Hub & Initiatives",
+        "Trustworthy & Robust ML"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_0f5f44d67a71",
+      "org_id": "uc-san-diego",
+      "organization_name": "UC San Diego",
+      "course_name": "Safety in Generative AI",
+      "course_number": "DSC 291",
+      "course_type": "Non-Executive — Graded Course",
+      "syllabus_url": "https://cseweb.ucsd.edu/~yuxiangw/classes/AIsafety-2025Fall/",
+      "website_url": "https://cseweb.ucsd.edu/~yuxiangw/classes/AIsafety-2025Fall/",
+      "organization_url": "https://ucsd.edu/",
+      "availability_status": "active",
+      "status_note": "",
+      "safety_topics": [
+        "Alignment & Foundations"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_0656fc1928c8",
+      "org_id": "uc-santa-barbara",
+      "organization_name": "UC Santa Barbara",
+      "course_name": "AI Safety at UCSB Fellowships",
+      "course_number": null,
+      "course_type": "Non-Executive — Student Fellowship",
+      "syllabus_url": "https://ucsbaisafety.org/",
+      "website_url": "https://ucsbaisafety.org/",
+      "organization_url": "https://www.ucsb.edu/",
+      "availability_status": "active",
+      "status_note": "",
+      "safety_topics": [
+        "Alignment & Foundations"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_ac0a15a01861",
+      "org_id": "ucla",
+      "organization_name": "UCLA",
+      "course_name": "Intro to AI Safety Fellowship (Bruin AI Safety)",
+      "course_number": null,
+      "course_type": "Non-Executive — Student Fellowship",
+      "syllabus_url": "https://aisafetyatucla.org/fellowships/",
+      "website_url": "https://aisafetyatucla.org",
+      "organization_url": "https://www.ucla.edu/",
+      "availability_status": "active",
+      "status_note": "",
+      "safety_topics": [
+        "Alignment & Foundations"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_eb33d1fd4e9b",
+      "org_id": "unc-chapel-hill",
+      "organization_name": "UNC Chapel Hill",
+      "course_name": "Carolina AI Alignment",
+      "course_number": null,
+      "course_type": "Non-Executive — Student Fellowship",
+      "syllabus_url": "https://www.carolinaaialignment.com/",
+      "website_url": "https://www.carolinaaialignment.com/",
+      "organization_url": "https://www.unc.edu/",
+      "availability_status": "active",
+      "status_note": "",
+      "safety_topics": [
+        "Alignment & Foundations"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_ab8de3ff2897",
+      "org_id": "university-of-chicago",
+      "organization_name": "University of Chicago",
+      "course_name": "AI Safety Group @ UChicago XLab",
+      "course_number": null,
+      "course_type": "Non-Executive — Student Fellowship",
+      "syllabus_url": "https://uchicagoaisafety.com",
+      "website_url": "https://uchicagoaisafety.com",
+      "organization_url": "https://www.uchicago.edu/",
+      "availability_status": "active",
+      "status_note": "",
+      "safety_topics": [
+        "Alignment & Foundations"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_85a5745c50ca",
+      "org_id": "university-of-colorado-boulder",
+      "organization_name": "University of Colorado Boulder",
+      "course_name": "AI at CU Boulder (Trustworthy & Responsible AI)",
+      "course_number": null,
+      "course_type": "Non-Executive — Institutional Initiative / Hub",
+      "syllabus_url": null,
+      "website_url": "https://www.colorado.edu/ai/",
+      "organization_url": "https://www.colorado.edu/",
+      "availability_status": "no_public_syllabus",
+      "status_note": "Campus initiative hub",
+      "safety_topics": [
+        "Institutional Hub & Initiatives",
+        "Trustworthy & Robust ML"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_b725ba865111",
+      "org_id": "university-of-illinois-urbana-champaign",
+      "organization_name": "University of Illinois Urbana-Champaign",
+      "course_name": "AI Alignment @ Illinois Fellowship",
+      "course_number": null,
+      "course_type": "Non-Executive — Student Fellowship",
+      "syllabus_url": "https://aialignmentillinois.org",
+      "website_url": "https://aialignmentillinois.org",
+      "organization_url": "https://illinois.edu/",
+      "availability_status": "active",
+      "status_note": "",
+      "safety_topics": [
+        "Alignment & Foundations"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_6b0082aa6cd4",
+      "org_id": "university-of-maryland-college-park",
+      "organization_name": "University of Maryland – College Park",
+      "course_name": "Maryland AI Security Initiative (MASI)",
+      "course_number": null,
+      "course_type": "Non-Executive — Student Fellowship",
+      "syllabus_url": "https://umdsafeai.com",
+      "website_url": "https://umdsafeai.com",
+      "organization_url": "https://umd.edu/",
+      "availability_status": "active",
+      "status_note": "",
+      "safety_topics": [
+        "Institutional Hub & Initiatives",
+        "LLM Security & Red-Teaming"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_938c3ee620c9",
+      "org_id": "university-of-massachusetts-amherst",
+      "organization_name": "University of Massachusetts Amherst",
+      "course_name": "AI Alignment",
+      "course_number": "COMPSCI 690S",
+      "course_type": "Non-Executive — Graded Course",
+      "syllabus_url": "https://people.cs.umass.edu/~sniekum/classes/AIA-F26/desc.php",
+      "website_url": "https://people.cs.umass.edu/~sniekum/classes/AIA-F26/desc.php",
+      "organization_url": "https://www.umass.edu/",
+      "availability_status": "active",
+      "status_note": "",
+      "safety_topics": [
+        "Alignment & Foundations"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_b8ab4abe5400",
+      "org_id": "university-of-michigan-ann-arbor",
+      "organization_name": "University of Michigan – Ann Arbor",
+      "course_name": "Michigan AI Safety Initiative (MAISI)",
+      "course_number": null,
+      "course_type": "Non-Executive — Student Fellowship",
+      "syllabus_url": "https://www.maisi.club/",
+      "website_url": "https://www.maisi.club/",
+      "organization_url": "https://umich.edu/",
+      "availability_status": "active",
+      "status_note": "",
+      "safety_topics": [
+        "Alignment & Foundations",
+        "Institutional Hub & Initiatives"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_8491fbc7fb09",
+      "org_id": "university-of-pennsylvania",
+      "organization_name": "University of Pennsylvania",
+      "course_name": "Safe AI @ Penn Fellowships",
+      "course_number": null,
+      "course_type": "Non-Executive — Student Fellowship",
+      "syllabus_url": "https://safeaipenn.org/",
+      "website_url": "https://safeaipenn.org/",
+      "organization_url": "https://www.upenn.edu/",
+      "availability_status": "active",
+      "status_note": "",
+      "safety_topics": [
+        "Alignment & Foundations"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_e2f5ad65fc7f",
+      "org_id": "university-of-pennsylvania",
+      "organization_name": "University of Pennsylvania",
+      "course_name": "Trustworthy Machine Learning",
+      "course_number": "CIS 7000 (now CIS 4270 / 5270)",
+      "course_type": "Non-Executive — Graded Course",
+      "syllabus_url": "https://www.engineering.upenn.edu/~obastani/cis7000/spring2024/index.html",
+      "website_url": "https://www.engineering.upenn.edu/~obastani/cis7000/spring2024/index.html",
+      "organization_url": "https://www.upenn.edu/",
+      "availability_status": "active",
+      "status_note": "",
+      "safety_topics": [
+        "Trustworthy & Robust ML"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_270a9e9adfcb",
+      "org_id": "university-of-southern-california",
+      "organization_name": "University of Southern California",
+      "course_name": "USC AI Trust Lab",
+      "course_number": null,
+      "course_type": "Non-Executive — Institutional Initiative / Hub",
+      "syllabus_url": null,
+      "website_url": "https://aiproducttrust.org",
+      "organization_url": "https://www.usc.edu/",
+      "availability_status": "no_public_syllabus",
+      "status_note": "Research & evaluation lab",
+      "safety_topics": [
+        "Institutional Hub & Initiatives",
+        "Trustworthy & Robust ML"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_9a7a253cb475",
+      "org_id": "university-of-texas-at-austin",
+      "organization_name": "University of Texas at Austin",
+      "course_name": "Austin AI Alignment Fellowship",
+      "course_number": null,
+      "course_type": "Non-Executive — Student Fellowship",
+      "syllabus_url": "https://www.austinaialignment.com/",
+      "website_url": "https://www.austinaialignment.com/",
+      "organization_url": "https://www.utexas.edu/",
+      "availability_status": "active",
+      "status_note": "",
+      "safety_topics": [
+        "Alignment & Foundations"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_a09514e5b3be",
+      "org_id": "university-of-washington",
+      "organization_name": "University of Washington",
+      "course_name": "Philosophy of AI",
+      "course_number": "CSE 490 A1",
+      "course_type": "Non-Executive — Graded Course",
+      "syllabus_url": "https://courses.cs.washington.edu/courses/cse490a1/22au/",
+      "website_url": "https://courses.cs.washington.edu/courses/cse490a1/22au/",
+      "organization_url": "https://www.washington.edu/",
+      "availability_status": "active",
+      "status_note": "",
+      "safety_topics": [
+        "Governance, Ethics & Policy"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_4da8e4b0a20c",
+      "org_id": "university-of-wisconsin-madison",
+      "organization_name": "University of Wisconsin – Madison",
+      "course_name": "Wisconsin AI Safety Initiative (WAISI)",
+      "course_number": null,
+      "course_type": "Non-Executive — Student Fellowship",
+      "syllabus_url": "https://waisi.org",
+      "website_url": "https://waisi.org",
+      "organization_url": "https://www.wisc.edu/",
+      "availability_status": "active",
+      "status_note": "",
+      "safety_topics": [
+        "Alignment & Foundations",
+        "Institutional Hub & Initiatives"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_ac7c1bbeaacb",
+      "org_id": "virginia-tech",
+      "organization_name": "Virginia Tech",
+      "course_name": "AI at Virginia Tech (Responsible AI Training)",
+      "course_number": null,
+      "course_type": "Non-Executive — Institutional Initiative / Hub",
+      "syllabus_url": null,
+      "website_url": "https://ai.vt.edu",
+      "organization_url": "https://www.vt.edu/",
+      "availability_status": "no_public_syllabus",
+      "status_note": "Self-paced TLOS portal",
+      "safety_topics": [
+        "Institutional Hub & Initiatives",
+        "Trustworthy & Robust ML"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    },
+    {
+      "course_uid": "crs_cf85974b5b55",
+      "org_id": "yale-university",
+      "organization_name": "Yale University",
+      "course_name": "Yale AI Alignment (YAIA) Fellowships",
+      "course_number": null,
+      "course_type": "Non-Executive — Student Fellowship",
+      "syllabus_url": "https://www.yaleaia.org/",
+      "website_url": "https://www.yaleaia.org/",
+      "organization_url": "https://www.yale.edu/",
+      "availability_status": "active",
+      "status_note": "",
+      "safety_topics": [
+        "Alignment & Foundations"
+      ],
+      "source_mode": "baseline",
+      "last_verified_at": null
+    }
+  ]
+}
