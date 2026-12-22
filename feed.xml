@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>AI Safety</title>
-  <subtitle>A collection of metadata for AI safety courses, research papers and blog posts.</subtitle>
+  <subtitle>A collection of metadata for AI safety courses, research papers and blog posts. This collection is meant to be read by people and programmable agents.</subtitle>
   <id>https://gabblinganalyst.github.io/ai_safety/</id>
-  <updated>2026-12-22T07:32:04Z</updated>
+  <updated>2026-12-22T07:51:31Z</updated>
   <link href="https://gabblinganalyst.github.io/ai_safety/" rel="alternate" type="text/html" />
   <link href="https://gabblinganalyst.github.io/ai_safety/feed.xml" rel="self" type="application/atom+xml" />
   <entry>
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_7235d92084c6</id>
     <title>Arizona State University — ASU Artificial Intelligence Initiative</title>
     <link href="https://ai.asu.edu/" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Institutional Initiative / Hub" />
     <summary type="text">Non-Executive — Institutional Initiative / Hub at Arizona State University. Campus initiative hub</summary>
   </entry>
@@ -18,7 +18,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_54295174a100</id>
     <title>Boston University — AI Safety &amp; Alignment at Boston University (AISA)</title>
     <link href="https://buaisa.org/" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Student Fellowship" />
     <summary type="text">Non-Executive — Student Fellowship at Boston University.</summary>
   </entry>
@@ -26,7 +26,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_1894cee7ff36</id>
     <title>Brown University — Brown AI Safety Team (BAIST) Fellowships</title>
     <link href="https://www.baist.ai/" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Student Fellowship" />
     <summary type="text">Non-Executive — Student Fellowship at Brown University.</summary>
   </entry>
@@ -34,7 +34,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_4be5e021f6c3</id>
     <title>Caltech — AI for Security Professionals: LLM Threats &amp; Defense (AI4SP-Custom)</title>
     <link href="https://ctme.caltech.edu/organizations/artificial-intelligence.html" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Executive — Pass/Fail Course" />
     <summary type="text">Executive — Pass/Fail Course at Caltech.</summary>
   </entry>
@@ -42,7 +42,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_7b60ab3989a3</id>
     <title>Carnegie Mellon University — Embodied Artificial Intelligence Safety (16-886)</title>
     <link href="https://abajcsy.github.io/embodied-ai-safety/" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Graded Course" />
     <summary type="text">Non-Executive — Graded Course at Carnegie Mellon University.</summary>
   </entry>
@@ -50,7 +50,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_a9c3edffb687</id>
     <title>Columbia University — AI Alignment Fellowships (CAIAC)</title>
     <link href="https://www.cualignment.org/" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Student Fellowship" />
     <summary type="text">Non-Executive — Student Fellowship at Columbia University.</summary>
   </entry>
@@ -58,7 +58,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_74cf59422136</id>
     <title>Columbia University — AI Safety, Ethics, and Policy (COMS W3995 (Archived, Sp18))</title>
     <link href="https://www.columbia.edu/" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Graded Course" />
     <summary type="text">Non-Executive — Graded Course at Columbia University. Archived, Sp18; no active public syllabus or course site</summary>
   </entry>
@@ -66,7 +66,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_5429ca79b5d4</id>
     <title>Cornell University — Intro to AI Safety &amp; Alignment (CS 1998)</title>
     <link href="https://classes.cornell.edu/browse/roster/FA26/class/CS/1998" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Pass/Fail Course" />
     <summary type="text">Non-Executive — Pass/Fail Course at Cornell University.</summary>
   </entry>
@@ -74,7 +74,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_aecd038f07cf</id>
     <title>Duke University — Duke Effective Altruism AI Safety Fellowship</title>
     <link href="https://www.dukeea.org/" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Student Fellowship" />
     <summary type="text">Non-Executive — Student Fellowship at Duke University.</summary>
   </entry>
@@ -82,7 +82,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_a129d9845cc5</id>
     <title>George Mason University — AI Safety and Governance Club Fellowships</title>
     <link href="https://www.gmuts.org/" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Student Fellowship" />
     <summary type="text">Non-Executive — Student Fellowship at George Mason University.</summary>
   </entry>
@@ -90,7 +90,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_85cd569565d3</id>
     <title>Georgia Institute of Technology — AI Safety Initiative (AISI) Fellowships</title>
     <link href="https://www.aisi.dev/" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Student Fellowship" />
     <summary type="text">Non-Executive — Student Fellowship at Georgia Institute of Technology.</summary>
   </entry>
@@ -98,7 +98,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_fdf2d542bae2</id>
     <title>Harvard University — AI Safety (CS 2881 / CS 2881R)</title>
     <link href="https://boazbk.github.io/mltheoryseminar/" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Graded Course" />
     <summary type="text">Non-Executive — Graded Course at Harvard University.</summary>
   </entry>
@@ -106,7 +106,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_8d44e4a9899f</id>
     <title>Indiana University Bloomington — IU Artificial Intelligence Initiatives</title>
     <link href="https://ai.iu.edu/" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Institutional Initiative / Hub" />
     <summary type="text">Non-Executive — Institutional Initiative / Hub at Indiana University Bloomington. Campus initiative hub</summary>
   </entry>
@@ -114,7 +114,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_547200f8325b</id>
     <title>Johns Hopkins University — AI Safety &amp; Biosecurity at Hopkins (ASBS)</title>
     <link href="https://www.jhuasbs.com/" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Student Fellowship" />
     <summary type="text">Non-Executive — Student Fellowship at Johns Hopkins University.</summary>
   </entry>
@@ -122,7 +122,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_ebb7dd710df3</id>
     <title>Johns Hopkins University — AI Safety, Alignment, &amp; Governance (EN.601.669)</title>
     <link href="https://www.jhu.edu/" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Graded Course" />
     <summary type="text">Non-Executive — Graded Course at Johns Hopkins University. JHU SIS / Semester.ly; no public syllabus</summary>
   </entry>
@@ -130,7 +130,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_67fa053cd634</id>
     <title>MIT — AI Safety Fundamentals (MAIA)</title>
     <link href="https://mitaialignment.org" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Student Fellowship" />
     <summary type="text">Non-Executive — Student Fellowship at MIT.</summary>
   </entry>
@@ -138,7 +138,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_c5819197e1b4</id>
     <title>MIT — AI, Decision Making, and Society (6.3950 / 6.3952)</title>
     <link href="https://catalog.mit.edu/subjects/6/" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Graded Course" />
     <summary type="text">Non-Executive — Graded Course at MIT. MIT Canvas; no public syllabus</summary>
   </entry>
@@ -146,7 +146,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_6f4d6c148e11</id>
     <title>New York University — NYU AI Safety Association</title>
     <link href="https://nyuaisafety.org" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Student Fellowship" />
     <summary type="text">Non-Executive — Student Fellowship at New York University.</summary>
   </entry>
@@ -154,7 +154,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_9a54171f779c</id>
     <title>Northeastern University — NU AI Safety Fellowships</title>
     <link href="https://nuaisafety.com/" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Student Fellowship" />
     <summary type="text">Non-Executive — Student Fellowship at Northeastern University.</summary>
   </entry>
@@ -162,7 +162,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_0ba8d66d92f2</id>
     <title>Northwestern University — Northwestern AI Safety &amp; Governance Group (NUAISG)</title>
     <link href="https://nuais.org" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Student Fellowship" />
     <summary type="text">Non-Executive — Student Fellowship at Northwestern University.</summary>
   </entry>
@@ -170,7 +170,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_809b1f86cfd1</id>
     <title>Ohio State University — AI at Ohio State (Responsible AI &amp; Fluency)</title>
     <link href="https://ai.osu.edu/" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Institutional Initiative / Hub" />
     <summary type="text">Non-Executive — Institutional Initiative / Hub at Ohio State University. Campus initiative hub</summary>
   </entry>
@@ -178,7 +178,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_d7a1989ce7b0</id>
     <title>Princeton University — AI Safety &amp; Alignment (COS 597Q)</title>
     <link href="https://sites.google.com/view/cos598aisafety/" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Graded Course" />
     <summary type="text">Non-Executive — Graded Course at Princeton University.</summary>
   </entry>
@@ -186,7 +186,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_ad5b801b4ada</id>
     <title>Purdue University — AI Safety Purdue Seminars &amp; Technical Program</title>
     <link href="https://aispurdue.org" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Student Fellowship" />
     <summary type="text">Non-Executive — Student Fellowship at Purdue University.</summary>
   </entry>
@@ -194,7 +194,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_076f0d16a72d</id>
     <title>Rice University — Responsible AI / AI Rice Hub</title>
     <link href="https://responsibleai.rice.edu/" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Institutional Initiative / Hub" />
     <summary type="text">Non-Executive — Institutional Initiative / Hub at Rice University. Campus hub &amp; guidelines</summary>
   </entry>
@@ -202,7 +202,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_06f8493bf61d</id>
     <title>Stanford University — Introduction to AI Safety (CS 120)</title>
     <link href="https://stanford-cs120.github.io/fall2026/" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Graded Course" />
     <summary type="text">Non-Executive — Graded Course at Stanford University.</summary>
   </entry>
@@ -210,7 +210,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_8630b2bce2ed</id>
     <title>Stanford University — Seminar on AI Safety (CS 521)</title>
     <link href="https://cs521.stanford.edu/" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Pass/Fail Course" />
     <summary type="text">Non-Executive — Pass/Fail Course at Stanford University.</summary>
   </entry>
@@ -218,7 +218,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_1a061e349853</id>
     <title>Stony Brook University — AI Innovation Institute (AI3)</title>
     <link href="https://ai.stonybrook.edu/" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Institutional Initiative / Hub" />
     <summary type="text">Non-Executive — Institutional Initiative / Hub at Stony Brook University. Institute portal</summary>
   </entry>
@@ -226,7 +226,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_d6acfd5ffe52</id>
     <title>UC Berkeley — Intro to AI Safety DeCal (BASIS) (CS 198 (DeCal))</title>
     <link href="https://berkeleyaisafety.com" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Pass/Fail Course" />
     <summary type="text">Non-Executive — Pass/Fail Course at UC Berkeley.</summary>
   </entry>
@@ -234,7 +234,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_9923aefbb582</id>
     <title>UC Berkeley — Understanding LLMs &amp; AI Safety (CS 194 / CS 294-267)</title>
     <link href="https://classes.berkeley.edu/content/2024-spring-compsci-294-267-lec-267" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Graded Course" />
     <summary type="text">Non-Executive — Graded Course at UC Berkeley.</summary>
   </entry>
@@ -242,7 +242,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_8dec71c11f67</id>
     <title>UC Irvine — AI Safety Collective at Irvine</title>
     <link href="https://aisafetyuci.org/" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Student Fellowship" />
     <summary type="text">Non-Executive — Student Fellowship at UC Irvine.</summary>
   </entry>
@@ -250,7 +250,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_d9f0b5c5fdb7</id>
     <title>UC Riverside — RAISE Institute (Trustworthy AI)</title>
     <link href="https://raise.ucr.edu/" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Institutional Initiative / Hub" />
     <summary type="text">Non-Executive — Institutional Initiative / Hub at UC Riverside. Institute portal</summary>
   </entry>
@@ -258,7 +258,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_0f5f44d67a71</id>
     <title>UC San Diego — Safety in Generative AI (DSC 291)</title>
     <link href="https://cseweb.ucsd.edu/~yuxiangw/classes/AIsafety-2025Fall/" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Graded Course" />
     <summary type="text">Non-Executive — Graded Course at UC San Diego.</summary>
   </entry>
@@ -266,7 +266,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_0656fc1928c8</id>
     <title>UC Santa Barbara — AI Safety at UCSB Fellowships</title>
     <link href="https://ucsbaisafety.org/" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Student Fellowship" />
     <summary type="text">Non-Executive — Student Fellowship at UC Santa Barbara.</summary>
   </entry>
@@ -274,7 +274,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_ac0a15a01861</id>
     <title>UCLA — Intro to AI Safety Fellowship (Bruin AI Safety)</title>
     <link href="https://aisafetyatucla.org" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Student Fellowship" />
     <summary type="text">Non-Executive — Student Fellowship at UCLA.</summary>
   </entry>
@@ -282,7 +282,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_eb33d1fd4e9b</id>
     <title>UNC Chapel Hill — Carolina AI Alignment</title>
     <link href="https://www.carolinaaialignment.com/" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Student Fellowship" />
     <summary type="text">Non-Executive — Student Fellowship at UNC Chapel Hill.</summary>
   </entry>
@@ -290,7 +290,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_ab8de3ff2897</id>
     <title>University of Chicago — AI Safety Group @ UChicago XLab</title>
     <link href="https://uchicagoaisafety.com" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Student Fellowship" />
     <summary type="text">Non-Executive — Student Fellowship at University of Chicago.</summary>
   </entry>
@@ -298,7 +298,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_85a5745c50ca</id>
     <title>University of Colorado Boulder — AI at CU Boulder (Trustworthy &amp; Responsible AI)</title>
     <link href="https://www.colorado.edu/ai/" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Institutional Initiative / Hub" />
     <summary type="text">Non-Executive — Institutional Initiative / Hub at University of Colorado Boulder. Campus initiative hub</summary>
   </entry>
@@ -306,7 +306,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_b725ba865111</id>
     <title>University of Illinois Urbana-Champaign — AI Alignment @ Illinois Fellowship</title>
     <link href="https://aialignmentillinois.org" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Student Fellowship" />
     <summary type="text">Non-Executive — Student Fellowship at University of Illinois Urbana-Champaign.</summary>
   </entry>
@@ -314,7 +314,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_6b0082aa6cd4</id>
     <title>University of Maryland – College Park — Maryland AI Security Initiative (MASI)</title>
     <link href="https://umdsafeai.com" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Student Fellowship" />
     <summary type="text">Non-Executive — Student Fellowship at University of Maryland – College Park.</summary>
   </entry>
@@ -322,7 +322,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_938c3ee620c9</id>
     <title>University of Massachusetts Amherst — AI Alignment (COMPSCI 690S)</title>
     <link href="https://people.cs.umass.edu/~sniekum/classes/AIA-F26/desc.php" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Graded Course" />
     <summary type="text">Non-Executive — Graded Course at University of Massachusetts Amherst.</summary>
   </entry>
@@ -330,7 +330,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_b8ab4abe5400</id>
     <title>University of Michigan – Ann Arbor — Michigan AI Safety Initiative (MAISI)</title>
     <link href="https://www.maisi.club/" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Student Fellowship" />
     <summary type="text">Non-Executive — Student Fellowship at University of Michigan – Ann Arbor.</summary>
   </entry>
@@ -338,7 +338,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_8491fbc7fb09</id>
     <title>University of Pennsylvania — Safe AI @ Penn Fellowships</title>
     <link href="https://safeaipenn.org/" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Student Fellowship" />
     <summary type="text">Non-Executive — Student Fellowship at University of Pennsylvania.</summary>
   </entry>
@@ -346,7 +346,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_e2f5ad65fc7f</id>
     <title>University of Pennsylvania — Trustworthy Machine Learning (CIS 7000 (now CIS 4270 / 5270))</title>
     <link href="https://www.engineering.upenn.edu/~obastani/cis7000/spring2024/index.html" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Graded Course" />
     <summary type="text">Non-Executive — Graded Course at University of Pennsylvania.</summary>
   </entry>
@@ -354,7 +354,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_270a9e9adfcb</id>
     <title>University of Southern California — USC AI Trust Lab</title>
     <link href="https://aiproducttrust.org" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Institutional Initiative / Hub" />
     <summary type="text">Non-Executive — Institutional Initiative / Hub at University of Southern California. Research &amp; evaluation lab</summary>
   </entry>
@@ -362,7 +362,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_9a7a253cb475</id>
     <title>University of Texas at Austin — Austin AI Alignment Fellowship</title>
     <link href="https://www.austinaialignment.com/" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Student Fellowship" />
     <summary type="text">Non-Executive — Student Fellowship at University of Texas at Austin.</summary>
   </entry>
@@ -370,7 +370,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_a09514e5b3be</id>
     <title>University of Washington — Philosophy of AI (CSE 490 A1)</title>
     <link href="https://courses.cs.washington.edu/courses/cse490a1/22au/" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Graded Course" />
     <summary type="text">Non-Executive — Graded Course at University of Washington.</summary>
   </entry>
@@ -378,7 +378,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_4da8e4b0a20c</id>
     <title>University of Wisconsin – Madison — Wisconsin AI Safety Initiative (WAISI)</title>
     <link href="https://waisi.org" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Student Fellowship" />
     <summary type="text">Non-Executive — Student Fellowship at University of Wisconsin – Madison.</summary>
   </entry>
@@ -386,7 +386,7 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_ac7c1bbeaacb</id>
     <title>Virginia Tech — AI at Virginia Tech (Responsible AI Training)</title>
     <link href="https://ai.vt.edu" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Institutional Initiative / Hub" />
     <summary type="text">Non-Executive — Institutional Initiative / Hub at Virginia Tech. Self-paced TLOS portal</summary>
   </entry>
@@ -394,8 +394,358 @@
     <id>https://gabblinganalyst.github.io/ai_safety/#course-crs_cf85974b5b55</id>
     <title>Yale University — Yale AI Alignment (YAIA) Fellowships</title>
     <link href="https://www.yaleaia.org/" rel="alternate" type="text/html" />
-    <updated>2026-12-22T07:32:04Z</updated>
+    <updated>2026-12-22T07:51:31Z</updated>
     <category term="Non-Executive — Student Fellowship" />
     <summary type="text">Non-Executive — Student Fellowship at Yale University.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.17272</id>
+    <title>[arXiv] FACT: Curating Learned Dynamics for MPPI When Most Logs Are Wrong — University of Texas at Austin</title>
+    <link href="https://arxiv.org/abs/2612.17272" rel="alternate" type="text/html" />
+    <updated>2026-12-10T18:41:47+00:00</updated>
+    <summary type="text">cs.RO paper affiliated with University of Texas at Austin.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.17197</id>
+    <title>[arXiv] Membrane Intelligence | Heart QC and DIWER: Architecture Level Hallucination Control Through Deterministic Governance, Evidence Reasoning, and Auditable Large Language Models — Georgia Institute of Technology</title>
+    <link href="https://arxiv.org/abs/2612.17197" rel="alternate" type="text/html" />
+    <updated>2026-12-10T17:52:21+00:00</updated>
+    <summary type="text">cs.AI paper affiliated with Georgia Institute of Technology.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.17119</id>
+    <title>[arXiv] CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping — UC San Diego</title>
+    <link href="https://arxiv.org/abs/2612.17119" rel="alternate" type="text/html" />
+    <updated>2026-12-10T17:08:50+00:00</updated>
+    <summary type="text">cs.CL paper affiliated with UC San Diego.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.16795</id>
+    <title>[arXiv] QuadGlyph-JEPA: Visual Market Encodings, Matched Pretraining Controls, and an Empirical Test of Target Alignment on Listed Equities — Stanford University</title>
+    <link href="https://arxiv.org/abs/2612.16795" rel="alternate" type="text/html" />
+    <updated>2026-12-10T13:57:15+00:00</updated>
+    <summary type="text">cs.LG paper affiliated with Stanford University.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.16676</id>
+    <title>[arXiv] TFPP-LLM: Temporal-Frequency Poly-Scale Patching for LLM-Based Topology-Agnostic Mobile Traffic Forecasting — Virginia Tech</title>
+    <link href="https://arxiv.org/abs/2612.16676" rel="alternate" type="text/html" />
+    <updated>2026-12-10T12:46:53+00:00</updated>
+    <summary type="text">cs.LG paper affiliated with Virginia Tech.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.15964</id>
+    <title>[arXiv] BAE: Machine Translation Evaluation Beyond Semantic Adequacy — Carnegie Mellon University</title>
+    <link href="https://arxiv.org/abs/2612.15964" rel="alternate" type="text/html" />
+    <updated>2026-12-10T01:21:44+00:00</updated>
+    <summary type="text">cs.CL paper affiliated with Carnegie Mellon University.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.15964</id>
+    <title>[arXiv] BAE: Machine Translation Evaluation Beyond Semantic Adequacy — University of Illinois Urbana-Champaign</title>
+    <link href="https://arxiv.org/abs/2612.15964" rel="alternate" type="text/html" />
+    <updated>2026-12-10T01:21:44+00:00</updated>
+    <summary type="text">cs.CL paper affiliated with University of Illinois Urbana-Champaign.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.15964</id>
+    <title>[arXiv] BAE: Machine Translation Evaluation Beyond Semantic Adequacy — University of Washington</title>
+    <link href="https://arxiv.org/abs/2612.15964" rel="alternate" type="text/html" />
+    <updated>2026-12-10T01:21:44+00:00</updated>
+    <summary type="text">cs.CL paper affiliated with University of Washington.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.15899</id>
+    <title>[arXiv] Compute buys capacity, not honesty: the time and requirements for raising alignment — MIT</title>
+    <link href="https://arxiv.org/abs/2612.15899" rel="alternate" type="text/html" />
+    <updated>2026-12-09T23:29:00+00:00</updated>
+    <summary type="text">cs.CY paper affiliated with MIT.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.15876</id>
+    <title>[arXiv] RoLGaL: Robust Learning for CVR Prediction via Guardrail-Guided Labeling — Meta</title>
+    <link href="https://arxiv.org/abs/2612.15876" rel="alternate" type="text/html" />
+    <updated>2026-12-09T22:47:24+00:00</updated>
+    <summary type="text">cs.LG paper affiliated with Meta.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.15812</id>
+    <title>[arXiv] Forget Me, Forget Them: Hijacking Unlearning in Multimodal LLMs with Adversarial Images — University of Massachusetts Amherst</title>
+    <link href="https://arxiv.org/abs/2612.15812" rel="alternate" type="text/html" />
+    <updated>2026-12-09T21:34:29+00:00</updated>
+    <summary type="text">cs.CR paper affiliated with University of Massachusetts Amherst.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.15776</id>
+    <title>[arXiv] Not All in One View: Bringing Evidence Together for Training-Free Chart and Table Question Answering — Boston University</title>
+    <link href="https://arxiv.org/abs/2612.15776" rel="alternate" type="text/html" />
+    <updated>2026-12-09T20:49:38+00:00</updated>
+    <summary type="text">cs.CV paper affiliated with Boston University.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.15402</id>
+    <title>[arXiv] MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing — Johns Hopkins University</title>
+    <link href="https://arxiv.org/abs/2612.15402" rel="alternate" type="text/html" />
+    <updated>2026-12-09T18:11:18+00:00</updated>
+    <summary type="text">cs.CL paper affiliated with Johns Hopkins University.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.15395</id>
+    <title>[arXiv] Coding Agents Can Hide and Restore Facts in Model Weights — University of Texas at Austin</title>
+    <link href="https://arxiv.org/abs/2612.15395" rel="alternate" type="text/html" />
+    <updated>2026-12-09T18:06:25+00:00</updated>
+    <summary type="text">cs.AI paper affiliated with University of Texas at Austin.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.15628</id>
+    <title>[arXiv] Reasoning About the wrong Request: Chain-of-Thought and Harm Recognition in Low-Resource African Languages — Carnegie Mellon University</title>
+    <link href="https://arxiv.org/abs/2612.15628" rel="alternate" type="text/html" />
+    <updated>2026-12-09T17:52:39+00:00</updated>
+    <summary type="text">cs.LG paper affiliated with Carnegie Mellon University.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.14811</id>
+    <title>[arXiv] The Shelf Life of LLM Findings — Stanford University</title>
+    <link href="https://arxiv.org/abs/2612.14811" rel="alternate" type="text/html" />
+    <updated>2026-12-09T11:30:56+00:00</updated>
+    <summary type="text">cs.AI paper affiliated with Stanford University.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.14553</id>
+    <title>[arXiv] Gaze-Aware VLMs for Object Grounding in Human-Robot Interaction — Carnegie Mellon University</title>
+    <link href="https://arxiv.org/abs/2612.14553" rel="alternate" type="text/html" />
+    <updated>2026-12-09T08:24:12+00:00</updated>
+    <summary type="text">cs.RO paper affiliated with Carnegie Mellon University.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.14494</id>
+    <title>[arXiv] Same Pose, Different Pieces: Aligning and Canonicalizing Partial Point Clouds Across Object Categories via Semantically Guided SO(3)-Equivariant Pooling — Amazon</title>
+    <link href="https://arxiv.org/abs/2612.14494" rel="alternate" type="text/html" />
+    <updated>2026-12-09T07:34:08+00:00</updated>
+    <summary type="text">cs.CV paper affiliated with Amazon.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.14401</id>
+    <title>[arXiv] Safety Gates for Vision Language Agents That Act on Screenshots — Stanford University</title>
+    <link href="https://arxiv.org/abs/2612.14401" rel="alternate" type="text/html" />
+    <updated>2026-12-09T06:02:10+00:00</updated>
+    <summary type="text">cs.LG paper affiliated with Stanford University.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.14401</id>
+    <title>[arXiv] Safety Gates for Vision Language Agents That Act on Screenshots — MIT</title>
+    <link href="https://arxiv.org/abs/2612.14401" rel="alternate" type="text/html" />
+    <updated>2026-12-09T06:02:10+00:00</updated>
+    <summary type="text">cs.LG paper affiliated with MIT.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.13496</id>
+    <title>[arXiv] Sample&amp;Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions — Amazon</title>
+    <link href="https://arxiv.org/abs/2612.13496" rel="alternate" type="text/html" />
+    <updated>2026-12-08T16:56:08+00:00</updated>
+    <summary type="text">cs.CV paper affiliated with Amazon.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.12604</id>
+    <title>[arXiv] FoleyStream: Real-Time Streaming Audio Generation for Long Videos — AMD</title>
+    <link href="https://arxiv.org/abs/2612.12604" rel="alternate" type="text/html" />
+    <updated>2026-12-08T07:14:18+00:00</updated>
+    <summary type="text">cs.CV paper affiliated with AMD.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.12448</id>
+    <title>[arXiv] Kinex: One Self-Improving Agent for Every Robot — Georgia Institute of Technology</title>
+    <link href="https://arxiv.org/abs/2612.12448" rel="alternate" type="text/html" />
+    <updated>2026-12-08T04:18:49+00:00</updated>
+    <summary type="text">cs.RO paper affiliated with Georgia Institute of Technology.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.12448</id>
+    <title>[arXiv] Kinex: One Self-Improving Agent for Every Robot — Harvard University</title>
+    <link href="https://arxiv.org/abs/2612.12448" rel="alternate" type="text/html" />
+    <updated>2026-12-08T04:18:49+00:00</updated>
+    <summary type="text">cs.RO paper affiliated with Harvard University.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.12385</id>
+    <title>[arXiv] LoopDistill: Student-Aware Knowledge Distillation for Looped Language Models — Meta</title>
+    <link href="https://arxiv.org/abs/2612.12385" rel="alternate" type="text/html" />
+    <updated>2026-12-08T03:20:57+00:00</updated>
+    <summary type="text">cs.CL paper affiliated with Meta.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.12385</id>
+    <title>[arXiv] LoopDistill: Student-Aware Knowledge Distillation for Looped Language Models — Purdue University</title>
+    <link href="https://arxiv.org/abs/2612.12385" rel="alternate" type="text/html" />
+    <updated>2026-12-08T03:20:57+00:00</updated>
+    <summary type="text">cs.CL paper affiliated with Purdue University.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.12243</id>
+    <title>[arXiv] MotionAlign: Motion-Guided Spatial Alignment for Human--Robot Calibration — University of Texas at Austin</title>
+    <link href="https://arxiv.org/abs/2612.12243" rel="alternate" type="text/html" />
+    <updated>2026-12-08T00:24:52+00:00</updated>
+    <summary type="text">cs.RO paper affiliated with University of Texas at Austin.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.12233</id>
+    <title>[arXiv] Stress-Testing Plato's Key Across Training Corpora — UC Berkeley</title>
+    <link href="https://arxiv.org/abs/2612.12233" rel="alternate" type="text/html" />
+    <updated>2026-12-08T00:14:00+00:00</updated>
+    <summary type="text">cs.AI paper affiliated with UC Berkeley.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.12226</id>
+    <title>[arXiv] PM1: A Multimodal Foundation Model for Genomes, Phenotypes, and Images at Biobank Scale — Stanford University</title>
+    <link href="https://arxiv.org/abs/2612.12226" rel="alternate" type="text/html" />
+    <updated>2026-12-08T00:03:31+00:00</updated>
+    <summary type="text">cs.LG paper affiliated with Stanford University.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.12195</id>
+    <title>[arXiv] Label-Free Crosslingual Alignment for Visual Question Answering — Amazon</title>
+    <link href="https://arxiv.org/abs/2612.12195" rel="alternate" type="text/html" />
+    <updated>2026-12-07T23:11:20+00:00</updated>
+    <summary type="text">cs.CL paper affiliated with Amazon.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.12120</id>
+    <title>[arXiv] Lost in the Sauce of Clutter: An Overlooked Gap in Multi-Modal Object Detection — Cornell University</title>
+    <link href="https://arxiv.org/abs/2612.12120" rel="alternate" type="text/html" />
+    <updated>2026-12-07T21:40:51+00:00</updated>
+    <summary type="text">cs.CV paper affiliated with Cornell University.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.12120</id>
+    <title>[arXiv] Lost in the Sauce of Clutter: An Overlooked Gap in Multi-Modal Object Detection — University of Pennsylvania</title>
+    <link href="https://arxiv.org/abs/2612.12120" rel="alternate" type="text/html" />
+    <updated>2026-12-07T21:40:51+00:00</updated>
+    <summary type="text">cs.CV paper affiliated with University of Pennsylvania.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.12118</id>
+    <title>[arXiv] The MIT AI Systems Dataset: Environmental, Compute, and Workload Traces — MIT</title>
+    <link href="https://arxiv.org/abs/2612.12118" rel="alternate" type="text/html" />
+    <updated>2026-12-07T21:39:51+00:00</updated>
+    <summary type="text">cs.AI paper affiliated with MIT.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.12058</id>
+    <title>[arXiv] Toward Snake-Like Magnetic Microrobots: Fabrication and Assembly of Rigid-Jointed and Compliant Modular Chains — Purdue University</title>
+    <link href="https://arxiv.org/abs/2612.12058" rel="alternate" type="text/html" />
+    <updated>2026-12-07T20:36:50+00:00</updated>
+    <summary type="text">cs.RO paper affiliated with Purdue University.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.12055</id>
+    <title>[arXiv] Faithful Reconstruction of Spectral Line Features in Neural Codecs for Astronomical Foundation Models — Northwestern University</title>
+    <link href="https://arxiv.org/abs/2612.12055" rel="alternate" type="text/html" />
+    <updated>2026-12-07T20:35:39+00:00</updated>
+    <summary type="text">cs.AI paper affiliated with Northwestern University.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.12055</id>
+    <title>[arXiv] Faithful Reconstruction of Spectral Line Features in Neural Codecs for Astronomical Foundation Models — University of Chicago</title>
+    <link href="https://arxiv.org/abs/2612.12055" rel="alternate" type="text/html" />
+    <updated>2026-12-07T20:35:39+00:00</updated>
+    <summary type="text">cs.AI paper affiliated with University of Chicago.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.11962</id>
+    <title>[arXiv] Computing an Accuracy-Complexity Tradeoff Frontier of Sum-of-Rules Models — MIT</title>
+    <link href="https://arxiv.org/abs/2612.11962" rel="alternate" type="text/html" />
+    <updated>2026-12-07T19:20:16+00:00</updated>
+    <summary type="text">cs.LG paper affiliated with MIT.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.11961</id>
+    <title>[arXiv] Debugging Tools for Reward Misalignment — Stanford University</title>
+    <link href="https://arxiv.org/abs/2612.11961" rel="alternate" type="text/html" />
+    <updated>2026-12-07T19:19:52+00:00</updated>
+    <summary type="text">cs.AI paper affiliated with Stanford University.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.11961</id>
+    <title>[arXiv] Debugging Tools for Reward Misalignment — Brown University</title>
+    <link href="https://arxiv.org/abs/2612.11961" rel="alternate" type="text/html" />
+    <updated>2026-12-07T19:19:52+00:00</updated>
+    <summary type="text">cs.AI paper affiliated with Brown University.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.11961</id>
+    <title>[arXiv] Debugging Tools for Reward Misalignment — University of Texas at Austin</title>
+    <link href="https://arxiv.org/abs/2612.11961" rel="alternate" type="text/html" />
+    <updated>2026-12-07T19:19:52+00:00</updated>
+    <summary type="text">cs.AI paper affiliated with University of Texas at Austin.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.11712</id>
+    <title>[arXiv] Code Any Shape: Feedforward 3D Program Generation from a Single Image — Stanford University</title>
+    <link href="https://arxiv.org/abs/2612.11712" rel="alternate" type="text/html" />
+    <updated>2026-12-07T18:59:32+00:00</updated>
+    <summary type="text">cs.CV paper affiliated with Stanford University.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.11712</id>
+    <title>[arXiv] Code Any Shape: Feedforward 3D Program Generation from a Single Image — Johns Hopkins University</title>
+    <link href="https://arxiv.org/abs/2612.11712" rel="alternate" type="text/html" />
+    <updated>2026-12-07T18:59:32+00:00</updated>
+    <summary type="text">cs.CV paper affiliated with Johns Hopkins University.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.11712</id>
+    <title>[arXiv] Code Any Shape: Feedforward 3D Program Generation from a Single Image — University of Illinois Urbana-Champaign</title>
+    <link href="https://arxiv.org/abs/2612.11712" rel="alternate" type="text/html" />
+    <updated>2026-12-07T18:59:32+00:00</updated>
+    <summary type="text">cs.CV paper affiliated with University of Illinois Urbana-Champaign.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.11636</id>
+    <title>[arXiv] Many Benign Errors are Better than A Few Severe Ones: Evaluating Hallucination Severity — Northeastern University</title>
+    <link href="https://arxiv.org/abs/2612.11636" rel="alternate" type="text/html" />
+    <updated>2026-12-07T18:30:18+00:00</updated>
+    <summary type="text">cs.CL paper affiliated with Northeastern University.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.11636</id>
+    <title>[arXiv] Many Benign Errors are Better than A Few Severe Ones: Evaluating Hallucination Severity — University of Chicago</title>
+    <link href="https://arxiv.org/abs/2612.11636" rel="alternate" type="text/html" />
+    <updated>2026-12-07T18:30:18+00:00</updated>
+    <summary type="text">cs.CL paper affiliated with University of Chicago.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.11626</id>
+    <title>[arXiv] Value Suppression Is Not Evidence of Deletion: Auditing Offline RL Unlearning Against Retained-Data Retraining — North Carolina State University</title>
+    <link href="https://arxiv.org/abs/2612.11626" rel="alternate" type="text/html" />
+    <updated>2026-12-07T18:24:20+00:00</updated>
+    <summary type="text">cs.LG paper affiliated with North Carolina State University.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.11555</id>
+    <title>[arXiv] It Speaks Like Me, but Can It Speak for Me? Curating Mimetic Agents for Delegated Workplace Communication — Microsoft Research</title>
+    <link href="https://arxiv.org/abs/2612.11555" rel="alternate" type="text/html" />
+    <updated>2026-12-07T17:36:29+00:00</updated>
+    <summary type="text">cs.HC paper affiliated with Microsoft Research.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.11555</id>
+    <title>[arXiv] It Speaks Like Me, but Can It Speak for Me? Curating Mimetic Agents for Delegated Workplace Communication — Stanford University</title>
+    <link href="https://arxiv.org/abs/2612.11555" rel="alternate" type="text/html" />
+    <updated>2026-12-07T17:36:29+00:00</updated>
+    <summary type="text">cs.HC paper affiliated with Stanford University.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.11555</id>
+    <title>[arXiv] It Speaks Like Me, but Can It Speak for Me? Curating Mimetic Agents for Delegated Workplace Communication — University of Illinois Urbana-Champaign</title>
+    <link href="https://arxiv.org/abs/2612.11555" rel="alternate" type="text/html" />
+    <updated>2026-12-07T17:36:29+00:00</updated>
+    <summary type="text">cs.HC paper affiliated with University of Illinois Urbana-Champaign.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.11555</id>
+    <title>[arXiv] It Speaks Like Me, but Can It Speak for Me? Curating Mimetic Agents for Delegated Workplace Communication — Microsoft</title>
+    <link href="https://arxiv.org/abs/2612.11555" rel="alternate" type="text/html" />
+    <updated>2026-12-07T17:36:29+00:00</updated>
+    <summary type="text">cs.HC paper affiliated with Microsoft.</summary>
   </entry>
 </feed>

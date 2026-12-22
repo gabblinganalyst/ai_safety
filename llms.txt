@@ -1,12 +1,12 @@
 # AI Safety
 
-> A collection of metadata for AI safety courses, research papers and blog posts.
+> A collection of metadata for AI safety courses, research papers and blog posts. This collection is meant to be read by people and programmable agents.
 
-Updated: 2026-12-22 15:32:04 SGT
+Updated: 2026-12-22 15:51:31 SGT
 Academic institutions: 45
 Verified offerings: 49
 Coverage gaps: 2
-Research papers: 0
+Research papers: 306
 Blog posts: 0
 
 ## Machine-Readable Endpoints

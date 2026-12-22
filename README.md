@@ -1,4 +1,6 @@
-# AI Safety Metadata
+# AI Safety
+
+![Published 2026-12-22 15:51:31 SGT](badges/published-2026-12-22.svg)
 
 ## Disclaimer
 
@@ -6,12 +8,12 @@
 
 ## AI Safety Metadata
 
-A collection of metadata for AI safety courses, research papers and blog posts.
+A collection of metadata for AI safety courses, research papers and blog posts. This collection is meant to be read by people and programmable agents.
 
-The AI safety courses of [48](https://gabblinganalyst.github.io/ai_safety/#directory-organizations) organizations are within scope.
+The AI safety courses of [56](https://gabblinganalyst.github.io/ai_safety/#organizations) organizations are within scope.
 
 1. Here are the people channels
-    * AI Safety Hub: [49 verified offerings, 0 papers](https://gabblinganalyst.github.io/ai_safety/)
+    * AI Safety Hub: [49 verified offerings, 306 papers](https://gabblinganalyst.github.io/ai_safety/)
 2. Here are the programmable agent channels
     * Atom 1.0 Feed: [`feed.xml`](https://gabblinganalyst.github.io/ai_safety/feed.xml)
     * Organizations JSON: [`data/organizations.json`](https://gabblinganalyst.github.io/ai_safety/data/organizations.json)
@@ -23,6 +25,4 @@ The AI safety courses of [48](https://gabblinganalyst.github.io/ai_safety/#direc
 ## Appendix
 
 * If a request for correction or a request for removal is needed, then: 1. Open an [issue](https://github.com/gabblinganalyst/ai_safety/issues/new), or 2. Send an email to [gabblinganalyst@gmail.com](mailto:gabblinganalyst@gmail.com).
-* Table: [Directory: Organizations](https://gabblinganalyst.github.io/ai_safety/#directory-organizations)
-* List: 7-Value Course Type Enum (`Non-Executive` & `Executive` offerings)
-* ![Published 2026-12-22](badges/published-2026-12-22.svg)
+* Table: [Organizations](https://gabblinganalyst.github.io/ai_safety/#organizations)

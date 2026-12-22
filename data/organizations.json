@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "generated_at_sgt": "2026-12-22 15:32:04",
-  "total_organizations": 48,
+  "generated_at_sgt": "2026-12-22 15:51:31",
+  "total_organizations": 56,
   "allowed_org_types": [
     "academic",
     "commercial_lab",
@@ -924,6 +924,30 @@
       "phase": 1
     },
     {
+      "org_id": "amazon",
+      "canonical_name": "Amazon",
+      "org_type": "commercial_lab",
+      "country_iso": "US",
+      "official_url": null,
+      "aliases": [
+        "Amazon"
+      ],
+      "ranking_sources": [],
+      "phase": 3
+    },
+    {
+      "org_id": "amd",
+      "canonical_name": "AMD",
+      "org_type": "commercial_lab",
+      "country_iso": "US",
+      "official_url": null,
+      "aliases": [
+        "AMD"
+      ],
+      "ranking_sources": [],
+      "phase": 3
+    },
+    {
       "org_id": "anthropic",
       "canonical_name": "Anthropic",
       "org_type": "commercial_lab",
@@ -953,6 +977,66 @@
       "phase": 3
     },
     {
+      "org_id": "intel",
+      "canonical_name": "Intel",
+      "org_type": "commercial_lab",
+      "country_iso": "US",
+      "official_url": null,
+      "aliases": [
+        "Intel"
+      ],
+      "ranking_sources": [],
+      "phase": 3
+    },
+    {
+      "org_id": "meta",
+      "canonical_name": "Meta",
+      "org_type": "commercial_lab",
+      "country_iso": "US",
+      "official_url": null,
+      "aliases": [
+        "Meta"
+      ],
+      "ranking_sources": [],
+      "phase": 3
+    },
+    {
+      "org_id": "microsoft",
+      "canonical_name": "Microsoft",
+      "org_type": "commercial_lab",
+      "country_iso": "US",
+      "official_url": null,
+      "aliases": [
+        "Microsoft"
+      ],
+      "ranking_sources": [],
+      "phase": 3
+    },
+    {
+      "org_id": "microsoft-research",
+      "canonical_name": "Microsoft Research",
+      "org_type": "commercial_lab",
+      "country_iso": "US",
+      "official_url": null,
+      "aliases": [
+        "Microsoft Research"
+      ],
+      "ranking_sources": [],
+      "phase": 3
+    },
+    {
+      "org_id": "nvidia",
+      "canonical_name": "NVIDIA",
+      "org_type": "commercial_lab",
+      "country_iso": "US",
+      "official_url": null,
+      "aliases": [
+        "NVIDIA"
+      ],
+      "ranking_sources": [],
+      "phase": 3
+    },
+    {
       "org_id": "openai",
       "canonical_name": "OpenAI",
       "org_type": "commercial_lab",
@@ -961,6 +1045,18 @@
       "aliases": [
         "OpenAI",
         "OpenAI LP"
+      ],
+      "ranking_sources": [],
+      "phase": 3
+    },
+    {
+      "org_id": "qualcomm",
+      "canonical_name": "Qualcomm",
+      "org_type": "commercial_lab",
+      "country_iso": "US",
+      "official_url": null,
+      "aliases": [
+        "Qualcomm"
       ],
       "ranking_sources": [],
       "phase": 3
