@@ -1,16 +1,16 @@
 # AI Safety
 
-![Published 2026-12-22 15:51:31 SGT](badges/published-2026-12-22.svg)
+![Last updated 2026-12-23 20:37:50 SGT](badges/last-updated-2026-12-23.svg)
 
 ## Disclaimer
 
-*This repository presents a collection of metadata for AI safety courses, research papers and blog posts. All underlying data which the metadata points to is the property of the respective institutions, authors, and publishers. The repository's owner does not have a partnership and is likely not acquainted with any of the institutions or individuals within the scope of this repository's coverage.*
+This repository presents a collection of metadata for AI safety courses, research papers and blog posts. All underlying data which the metadata points to is the property of the respective institutions, authors, and publishers. The repository's owner does not have a partnership and is likely not acquainted with any of the institutions or individuals within the scope of this repository's coverage.
 
 ## AI Safety Metadata
 
 A collection of metadata for AI safety courses, research papers and blog posts. This collection is meant to be read by people and programmable agents.
 
-The AI safety courses of [56](https://gabblinganalyst.github.io/ai_safety/#organizations) organizations are within scope.
+The AI safety metadata of [56](https://gabblinganalyst.github.io/ai_safety/organizations.html) organizations is within scope.
 
 1. Here are the people channels
     * AI Safety Hub: [49 verified offerings, 306 papers](https://gabblinganalyst.github.io/ai_safety/)
@@ -22,7 +22,6 @@ The AI safety courses of [56](https://gabblinganalyst.github.io/ai_safety/#organ
     * Blog Posts JSON: [`data/blogs.json`](https://gabblinganalyst.github.io/ai_safety/data/blogs.json)
     * LLM Agent Guide: [`llms.txt`](https://gabblinganalyst.github.io/ai_safety/llms.txt)
 
-## Appendix
+## Footnote
 
-* If a request for correction or a request for removal is needed, then: 1. Open an [issue](https://github.com/gabblinganalyst/ai_safety/issues/new), or 2. Send an email to [gabblinganalyst@gmail.com](mailto:gabblinganalyst@gmail.com).
-* Table: [Organizations](https://gabblinganalyst.github.io/ai_safety/#organizations)
+If a request for correction or a request for removal is needed, then: 1. Open an [issue](https://github.com/gabblinganalyst/ai_safety/issues/new), or 2. Send an email to [gabblinganalyst@gmail.com](mailto:gabblinganalyst@gmail.com).

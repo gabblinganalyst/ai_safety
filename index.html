@@ -1,0 +1,1807 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="A collection of metadata for AI safety courses, research papers and blog posts. This collection is meant to be read by people and programmable agents." name="description"/>
+  <meta property="og:title" content="AI Safety"/>
+  <meta property="og:description" content="A collection of metadata for AI safety courses, research papers and blog posts. This collection is meant to be read by people and programmable agents."/>
+  <meta property="og:url" content="https://gabblinganalyst.github.io/ai_safety/"/>
+  <meta property="og:type" content="website"/>
+  <link rel="canonical" href="https://gabblinganalyst.github.io/ai_safety/"/>
+  <title>AI Safety</title>
+  <link rel="preload" href="./fonts/outfit/Outfit-latin-variable.woff2" as="font" type="font/woff2" crossorigin/>
+  <link href="./gabblinganalyst.jpg" rel="icon" type="image/jpeg"/>
+  <link href="./styles.css" rel="stylesheet"/>
+  <style>
+:root { --muted-grey: #777; }
+.container { max-width: 860px; margin: 0 auto; padding: 1.5rem 1.25rem 2rem; }
+.card {
+  background-color: var(--pure-white);
+  padding: 2rem 2.25rem;
+  margin-bottom: 0;
+  border: 1px solid var(--hairline);
+  border-radius: 6px;
+  box-shadow: none;
+  box-sizing: border-box;
+}
+.card h1 {
+  font-size: 1.65rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.25rem;
+  line-height: 1.2;
+  color: var(--stark-black);
+}
+.metric-label.publication-date {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #777;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.85rem;
+}
+.intro-copy {
+  font-size: 0.98rem;
+  color: #333;
+  margin-bottom: 1.35rem;
+}
+.section-block { margin-top: 1.25rem; }
+.section-header {
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  margin-bottom: 0.65rem;
+  color: var(--stark-black);
+  border-bottom: 1.5px solid rgba(26, 26, 26, 0.15);
+  padding-bottom: 0.3rem;
+}
+.publication-list { display: flex; flex-direction: column; gap: 0.5rem; }
+.publication-item {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 0.85rem 1.05rem;
+  background-color: #ffffff;
+  border: 1px solid rgba(26, 26, 26, 0.13);
+  border-radius: 8px;
+  transition: background-color 0.18s ease, border-color 0.18s ease,
+    box-shadow 0.18s ease;
+}
+.publication-item:hover {
+  background-color: rgba(55, 98, 227, 0.025);
+  border-color: rgba(55, 98, 227, 0.35);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+}
+.item-num {
+  width: 26px;
+  height: 26px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  background: #F4F1EA;
+  border: 1px solid var(--hairline);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #555;
+}
+.publication-content { flex: 1; min-width: 0; }
+.post-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 0.1rem;
+  line-height: 1.2;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: #666;
+}
+.meta-text { font-size: 0.78rem; font-weight: 500; color: #666; }
+.meta-sep { color: #999; user-select: none; }
+.meta-blog a {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: #666;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+.meta-blog a:hover,
+.meta-blog a:active,
+.meta-blog a:focus-visible {
+  color: var(--vibrant-blue);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.publication-title {
+  font-size: 1.02rem;
+  font-weight: 500;
+  line-height: 1.35;
+  margin: 0;
+}
+.publication-title a {
+  color: var(--stark-black);
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+.publication-title a:hover,
+.publication-title a:active,
+.publication-title a:focus-visible {
+  color: var(--vibrant-blue);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.footnote {
+  padding: 0.55rem 0.8rem;
+  border: 1px solid #d8d4ca;
+  border-radius: 6px;
+  background-color: #faf9f6;
+  margin-top: 0.5rem;
+  font-size: 0.74rem;
+  line-height: 1.5;
+  color: #666;
+}
+.footnote-details summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: #555;
+  width: fit-content;
+}
+.footnote-details[open] summary { margin-bottom: 0.4rem; }
+.footnote-details ol {
+  margin: 0;
+  padding-left: 1.15rem;
+  list-style-position: outside;
+}
+.footnote-details li { margin-bottom: 0.25rem; }
+.appendix-box {
+  margin-top: 0.5rem;
+}
+.appendix-sub {
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: #555;
+  margin: 0.7rem 0 0.35rem;
+}
+.appendix-sub:first-of-type { margin-top: 0.2rem; }
+.writers-table-wrap { overflow-x: auto; }
+.writers-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.74rem;
+  color: #666;
+}
+.writers-table th,
+.writers-table td {
+  text-align: left;
+  padding: 0.35rem 0.55rem;
+  border-bottom: 1px solid #ece8df;
+  white-space: nowrap;
+}
+.writers-table th {
+  font-weight: 600;
+  color: #555;
+  background: #f4f1ea;
+}
+.agent-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  list-style: none;
+  margin: 0.35rem 0 0;
+  padding: 0;
+}
+.agent-links li { margin: 0; }
+.agent-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.24rem 0.62rem;
+  border: 1px solid var(--hairline);
+  border-radius: 999px;
+  background: #ffffff;
+  font-size: 0.76rem;
+  font-weight: 500;
+  color: var(--vibrant-blue);
+}
+.agent-pill:hover {
+  border-color: var(--vibrant-blue);
+  background: rgba(55, 98, 227, 0.05);
+}
+.empty-group {
+  color: var(--muted-grey);
+  font-size: 0.9rem;
+  font-style: italic;
+  margin: 0;
+  padding: 0.95rem 1.15rem;
+  border: 1px solid rgba(26, 26, 26, 0.13);
+  border-radius: 8px;
+  background: #ffffff;
+}
+.writers-index-note {
+  margin: 0.55rem 0 0;
+  font-size: 0.74rem;
+  color: #666;
+}
+.back-link {
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--vibrant-blue);
+  text-decoration: none;
+}
+.back-link:hover { text-decoration: underline; }
+@media (max-width: 860px) {
+  .container { padding: 1.25rem 1rem 1.75rem; }
+  .card { padding: 1.5rem 1.5rem; }
+}
+@media (max-width: 640px) {
+  .container { padding: 0.85rem 0.6rem 1.5rem; }
+  .card { padding: 1.15rem 0.9rem; }
+  .card h1 { font-size: 1.3rem; }
+  .publication-item { padding: 0.75rem 0.8rem; gap: 0.65rem; }
+  .publication-title { font-size: 0.94rem; }
+}
+  </style>
+</head>
+<body>
+  <main class="container">
+    <article class="card">
+      <header id="page-header">
+        <h1>AI Safety</h1>
+        <div class="metric-label publication-date">Last updated: 2026-12-23 20:37:50 SGT</div>
+        <p class="intro-copy">A collection of metadata for AI safety courses, research papers and blog posts. This collection is meant to be read by people and programmable agents.</p>
+      </header>
+
+      <section class="section-block" id="courses">
+        <div class="section-header">
+          <span>US University AI Safety Courses</span>
+        </div>
+        <div class="publication-list">
+          <div class="publication-item">
+            <span class="item-num">1</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">Arizona State University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Institutional Initiative / Hub</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.asu.edu/">University</a></span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">No public syllabus (Campus initiative hub)</span>
+              </div>
+              <p class="publication-title"><a href="https://ai.asu.edu/">ASU Artificial Intelligence Initiative</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">2</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">Boston University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Student Fellowship</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.bu.edu/">University</a></span>
+              </div>
+              <p class="publication-title"><a href="https://buaisa.org/">AI Safety &amp; Alignment at Boston University (AISA)</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">3</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">Brown University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Student Fellowship</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.brown.edu/">University</a></span>
+              </div>
+              <p class="publication-title"><a href="https://www.baist.ai/">Brown AI Safety Team (BAIST) Fellowships</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">4</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">Caltech</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">AI4SP-Custom</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Executive — Pass/Fail Course</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://ctme.caltech.edu/ai-security-llm-threats-training-custom.html">Syllabus</a></span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.caltech.edu/">University</a></span>
+              </div>
+              <p class="publication-title"><a href="https://ctme.caltech.edu/organizations/artificial-intelligence.html">AI for Security Professionals: LLM Threats &amp; Defense</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">5</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">Carnegie Mellon University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">16-886</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Graded Course</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.cmu.edu/">University</a></span>
+              </div>
+              <p class="publication-title"><a href="https://abajcsy.github.io/embodied-ai-safety/">Embodied Artificial Intelligence Safety</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">6</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">Columbia University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Student Fellowship</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.columbia.edu/">University</a></span>
+              </div>
+              <p class="publication-title"><a href="https://www.cualignment.org/">AI Alignment Fellowships (CAIAC)</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">7</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">Columbia University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">COMS W3995 (Archived, Sp18)</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Graded Course</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.columbia.edu/">University</a></span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Archived (Archived, Sp18; no active public syllabus or course site)</span>
+              </div>
+              <p class="publication-title">AI Safety, Ethics, and Policy</p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">8</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">Cornell University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">CS 1998</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Pass/Fail Course</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.cornell-aia.org/programs/cs1998">Syllabus</a></span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.cornell.edu/">University</a></span>
+              </div>
+              <p class="publication-title"><a href="https://classes.cornell.edu/browse/roster/FA26/class/CS/1998">Intro to AI Safety &amp; Alignment</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">9</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">Duke University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Student Fellowship</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.duke.edu/">University</a></span>
+              </div>
+              <p class="publication-title"><a href="https://www.dukeea.org/">Duke Effective Altruism AI Safety Fellowship</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">10</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">George Mason University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Student Fellowship</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.gmu.edu/">University</a></span>
+              </div>
+              <p class="publication-title"><a href="https://www.gmuts.org/">AI Safety and Governance Club Fellowships</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">11</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">Georgia Institute of Technology</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Student Fellowship</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.gatech.edu/">University</a></span>
+              </div>
+              <p class="publication-title"><a href="https://www.aisi.dev/">AI Safety Initiative (AISI) Fellowships</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">12</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">Harvard University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">CS 2881 / CS 2881R</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Graded Course</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.harvard.edu/">University</a></span>
+              </div>
+              <p class="publication-title"><a href="https://boazbk.github.io/mltheoryseminar/">AI Safety</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">13</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">Indiana University Bloomington</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Institutional Initiative / Hub</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://bloomington.iu.edu/">University</a></span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">No public syllabus (Campus initiative hub)</span>
+              </div>
+              <p class="publication-title"><a href="https://ai.iu.edu/">IU Artificial Intelligence Initiatives</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">14</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">Johns Hopkins University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Student Fellowship</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.jhu.edu/">University</a></span>
+              </div>
+              <p class="publication-title"><a href="https://www.jhuasbs.com/">AI Safety &amp; Biosecurity at Hopkins (ASBS)</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">15</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">Johns Hopkins University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">EN.601.669</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Graded Course</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.jhu.edu/">University</a></span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">No public syllabus (JHU SIS / Semester.ly; no public syllabus)</span>
+              </div>
+              <p class="publication-title">AI Safety, Alignment, &amp; Governance</p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">16</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">MIT</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Student Fellowship</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.mit.edu/">University</a></span>
+              </div>
+              <p class="publication-title"><a href="https://mitaialignment.org">AI Safety Fundamentals (MAIA)</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">17</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">MIT</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">6.3950 / 6.3952</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Graded Course</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.mit.edu/">University</a></span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">No public syllabus (MIT Canvas; no public syllabus)</span>
+              </div>
+              <p class="publication-title"><a href="https://catalog.mit.edu/subjects/6/">AI, Decision Making, and Society</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">18</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">New York University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Student Fellowship</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.nyu.edu/">University</a></span>
+              </div>
+              <p class="publication-title"><a href="https://nyuaisafety.org">NYU AI Safety Association</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">19</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">Northeastern University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Student Fellowship</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.northeastern.edu/">University</a></span>
+              </div>
+              <p class="publication-title"><a href="https://nuaisafety.com/">NU AI Safety Fellowships</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">20</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">Northwestern University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Student Fellowship</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.northwestern.edu/">University</a></span>
+              </div>
+              <p class="publication-title"><a href="https://nuais.org">Northwestern AI Safety &amp; Governance Group (NUAISG)</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">21</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">Ohio State University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Institutional Initiative / Hub</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.osu.edu/">University</a></span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">No public syllabus (Campus initiative hub)</span>
+              </div>
+              <p class="publication-title"><a href="https://ai.osu.edu/">AI at Ohio State (Responsible AI &amp; Fluency)</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">22</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">Princeton University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">COS 597Q</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Graded Course</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.princeton.edu/">University</a></span>
+              </div>
+              <p class="publication-title"><a href="https://sites.google.com/view/cos598aisafety/">AI Safety &amp; Alignment</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">23</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">Purdue University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Student Fellowship</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.purdue.edu/">University</a></span>
+              </div>
+              <p class="publication-title"><a href="https://aispurdue.org">AI Safety Purdue Seminars &amp; Technical Program</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">24</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">Rice University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Institutional Initiative / Hub</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.rice.edu/">University</a></span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">No public syllabus (Campus hub &amp; guidelines)</span>
+              </div>
+              <p class="publication-title"><a href="https://responsibleai.rice.edu/">Responsible AI / AI Rice Hub</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">25</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">Stanford University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">CS 120</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Graded Course</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://web.stanford.edu/class/cs120/">Syllabus</a></span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.stanford.edu/">University</a></span>
+              </div>
+              <p class="publication-title"><a href="https://stanford-cs120.github.io/fall2026/">Introduction to AI Safety</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">26</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">Stanford University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">CS 521</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Pass/Fail Course</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://cs521.stanford.edu/speaker-schedule-2025/">Syllabus</a></span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.stanford.edu/">University</a></span>
+              </div>
+              <p class="publication-title"><a href="https://cs521.stanford.edu/">Seminar on AI Safety</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">27</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">Stony Brook University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Institutional Initiative / Hub</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.stonybrook.edu/">University</a></span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">No public syllabus (Institute portal)</span>
+              </div>
+              <p class="publication-title"><a href="https://ai.stonybrook.edu/">AI Innovation Institute (AI3)</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">28</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">UC Berkeley</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">CS 198 (DeCal)</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Pass/Fail Course</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://berkeleyaisafety.com/programs/">Syllabus</a></span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.berkeley.edu/">University</a></span>
+              </div>
+              <p class="publication-title"><a href="https://berkeleyaisafety.com">Intro to AI Safety DeCal (BASIS)</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">29</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">UC Berkeley</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">CS 194 / CS 294-267</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Graded Course</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://rdi.berkeley.edu/understanding_llms/s24">Syllabus</a></span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.berkeley.edu/">University</a></span>
+              </div>
+              <p class="publication-title"><a href="https://classes.berkeley.edu/content/2024-spring-compsci-294-267-lec-267">Understanding LLMs &amp; AI Safety</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">30</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">UC Irvine</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Student Fellowship</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://uci.edu/">University</a></span>
+              </div>
+              <p class="publication-title"><a href="https://aisafetyuci.org/">AI Safety Collective at Irvine</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">31</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">UC Riverside</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Institutional Initiative / Hub</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.ucr.edu/">University</a></span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">No public syllabus (Institute portal)</span>
+              </div>
+              <p class="publication-title"><a href="https://raise.ucr.edu/">RAISE Institute (Trustworthy AI)</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">32</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">UC San Diego</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">DSC 291</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Graded Course</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://ucsd.edu/">University</a></span>
+              </div>
+              <p class="publication-title"><a href="https://cseweb.ucsd.edu/~yuxiangw/classes/AIsafety-2025Fall/">Safety in Generative AI</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">33</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">UC Santa Barbara</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Student Fellowship</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.ucsb.edu/">University</a></span>
+              </div>
+              <p class="publication-title"><a href="https://ucsbaisafety.org/">AI Safety at UCSB Fellowships</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">34</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">UCLA</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Student Fellowship</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://aisafetyatucla.org/fellowships/">Syllabus</a></span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.ucla.edu/">University</a></span>
+              </div>
+              <p class="publication-title"><a href="https://aisafetyatucla.org">Intro to AI Safety Fellowship (Bruin AI Safety)</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">35</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">UNC Chapel Hill</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Student Fellowship</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.unc.edu/">University</a></span>
+              </div>
+              <p class="publication-title"><a href="https://www.carolinaaialignment.com/">Carolina AI Alignment</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">36</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">University of Chicago</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Student Fellowship</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.uchicago.edu/">University</a></span>
+              </div>
+              <p class="publication-title"><a href="https://uchicagoaisafety.com">AI Safety Group @ UChicago XLab</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">37</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">University of Colorado Boulder</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Institutional Initiative / Hub</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.colorado.edu/">University</a></span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">No public syllabus (Campus initiative hub)</span>
+              </div>
+              <p class="publication-title"><a href="https://www.colorado.edu/ai/">AI at CU Boulder (Trustworthy &amp; Responsible AI)</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">38</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">University of Illinois Urbana-Champaign</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Student Fellowship</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://illinois.edu/">University</a></span>
+              </div>
+              <p class="publication-title"><a href="https://aialignmentillinois.org">AI Alignment @ Illinois Fellowship</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">39</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">University of Maryland – College Park</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Student Fellowship</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://umd.edu/">University</a></span>
+              </div>
+              <p class="publication-title"><a href="https://umdsafeai.com">Maryland AI Security Initiative (MASI)</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">40</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">University of Massachusetts Amherst</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">COMPSCI 690S</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Graded Course</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.umass.edu/">University</a></span>
+              </div>
+              <p class="publication-title"><a href="https://people.cs.umass.edu/~sniekum/classes/AIA-F26/desc.php">AI Alignment</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">41</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">University of Michigan – Ann Arbor</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Student Fellowship</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://umich.edu/">University</a></span>
+              </div>
+              <p class="publication-title"><a href="https://www.maisi.club/">Michigan AI Safety Initiative (MAISI)</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">42</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">University of Pennsylvania</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Student Fellowship</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.upenn.edu/">University</a></span>
+              </div>
+              <p class="publication-title"><a href="https://safeaipenn.org/">Safe AI @ Penn Fellowships</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">43</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">University of Pennsylvania</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">CIS 7000 (now CIS 4270 / 5270)</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Graded Course</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.upenn.edu/">University</a></span>
+              </div>
+              <p class="publication-title"><a href="https://www.engineering.upenn.edu/~obastani/cis7000/spring2024/index.html">Trustworthy Machine Learning</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">44</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">University of Southern California</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Institutional Initiative / Hub</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.usc.edu/">University</a></span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">No public syllabus (Research &amp; evaluation lab)</span>
+              </div>
+              <p class="publication-title"><a href="https://aiproducttrust.org">USC AI Trust Lab</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">45</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">University of Texas at Austin</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Student Fellowship</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.utexas.edu/">University</a></span>
+              </div>
+              <p class="publication-title"><a href="https://www.austinaialignment.com/">Austin AI Alignment Fellowship</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">46</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">University of Washington</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">CSE 490 A1</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Graded Course</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.washington.edu/">University</a></span>
+              </div>
+              <p class="publication-title"><a href="https://courses.cs.washington.edu/courses/cse490a1/22au/">Philosophy of AI</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">47</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">University of Wisconsin – Madison</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Student Fellowship</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.wisc.edu/">University</a></span>
+              </div>
+              <p class="publication-title"><a href="https://waisi.org">Wisconsin AI Safety Initiative (WAISI)</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">48</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">Virginia Tech</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Institutional Initiative / Hub</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.vt.edu/">University</a></span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">No public syllabus (Self-paced TLOS portal)</span>
+              </div>
+              <p class="publication-title"><a href="https://ai.vt.edu">AI at Virginia Tech (Responsible AI Training)</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">49</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">Yale University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Non-Executive — Student Fellowship</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://www.yale.edu/">University</a></span>
+              </div>
+              <p class="publication-title"><a href="https://www.yaleaia.org/">Yale AI Alignment (YAIA) Fellowships</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-block" id="recent-papers">
+        <div class="section-header">
+          <span>Recently Published Research Papers</span>
+        </div>
+        <div class="publication-list">
+          <div class="publication-item">
+            <span class="item-num">1</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-10</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">University of Texas at Austin</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.RO</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.17272">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.17272">FACT: Curating Learned Dynamics for MPPI When Most Logs Are Wrong</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">2</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-10</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Georgia Institute of Technology</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.AI</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.17197">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.17197">Membrane Intelligence | Heart QC and DIWER: Architecture Level Hallucination Control Through Deterministic Governance, Evidence Reasoning, and Auditable Large Language Models</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">3</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-10</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">UC San Diego</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.CL</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.17119">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.17119">CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">4</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-10</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Stanford University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.LG</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.16795">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.16795">QuadGlyph-JEPA: Visual Market Encodings, Matched Pretraining Controls, and an Empirical Test of Target Alignment on Listed Equities</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">5</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-10</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Virginia Tech</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.LG</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.16676">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.16676">TFPP-LLM: Temporal-Frequency Poly-Scale Patching for LLM-Based Topology-Agnostic Mobile Traffic Forecasting</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">6</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-10</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Carnegie Mellon University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.CL</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.15964">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.15964">BAE: Machine Translation Evaluation Beyond Semantic Adequacy</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">7</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-10</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">University of Illinois Urbana-Champaign</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.CL</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.15964">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.15964">BAE: Machine Translation Evaluation Beyond Semantic Adequacy</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">8</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-10</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">University of Washington</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.CL</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.15964">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.15964">BAE: Machine Translation Evaluation Beyond Semantic Adequacy</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">9</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-09</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">MIT</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.CY</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.15899">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.15899">Compute buys capacity, not honesty: the time and requirements for raising alignment</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">10</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-09</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Meta</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.LG</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.15876">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.15876">RoLGaL: Robust Learning for CVR Prediction via Guardrail-Guided Labeling</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">11</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-09</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">University of Massachusetts Amherst</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.CR</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.15812">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.15812">Forget Me, Forget Them: Hijacking Unlearning in Multimodal LLMs with Adversarial Images</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">12</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-09</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Boston University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.CV</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.15776">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.15776">Not All in One View: Bringing Evidence Together for Training-Free Chart and Table Question Answering</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">13</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-09</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Johns Hopkins University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.CL</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.15402">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.15402">MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">14</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-09</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">University of Texas at Austin</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.AI</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.15395">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.15395">Coding Agents Can Hide and Restore Facts in Model Weights</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">15</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-09</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Carnegie Mellon University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.LG</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.15628">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.15628">Reasoning About the wrong Request: Chain-of-Thought and Harm Recognition in Low-Resource African Languages</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">16</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-09</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Stanford University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.AI</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.14811">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.14811">The Shelf Life of LLM Findings</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">17</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-09</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Carnegie Mellon University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.RO</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.14553">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.14553">Gaze-Aware VLMs for Object Grounding in Human-Robot Interaction</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">18</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-09</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Amazon</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.CV</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.14494">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.14494">Same Pose, Different Pieces: Aligning and Canonicalizing Partial Point Clouds Across Object Categories via Semantically Guided SO(3)-Equivariant Pooling</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">19</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-09</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Stanford University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.LG</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.14401">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.14401">Safety Gates for Vision Language Agents That Act on Screenshots</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">20</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-09</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">MIT</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.LG</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.14401">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.14401">Safety Gates for Vision Language Agents That Act on Screenshots</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">21</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-08</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Amazon</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.CV</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.13496">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.13496">Sample&amp;Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">22</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-08</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">AMD</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.CV</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.12604">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.12604">FoleyStream: Real-Time Streaming Audio Generation for Long Videos</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">23</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-08</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Georgia Institute of Technology</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.RO</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.12448">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.12448">Kinex: One Self-Improving Agent for Every Robot</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">24</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-08</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Harvard University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.RO</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.12448">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.12448">Kinex: One Self-Improving Agent for Every Robot</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">25</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-08</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Meta</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.CL</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.12385">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.12385">LoopDistill: Student-Aware Knowledge Distillation for Looped Language Models</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">26</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-08</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Purdue University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.CL</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.12385">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.12385">LoopDistill: Student-Aware Knowledge Distillation for Looped Language Models</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">27</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-08</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">University of Texas at Austin</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.RO</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.12243">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.12243">MotionAlign: Motion-Guided Spatial Alignment for Human--Robot Calibration</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">28</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-08</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">UC Berkeley</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.AI</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.12233">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.12233">Stress-Testing Plato&#x27;s Key Across Training Corpora</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">29</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-08</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Stanford University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.LG</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.12226">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.12226">PM1: A Multimodal Foundation Model for Genomes, Phenotypes, and Images at Biobank Scale</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">30</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-07</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Amazon</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.CL</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.12195">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.12195">Label-Free Crosslingual Alignment for Visual Question Answering</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">31</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-07</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Cornell University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.CV</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.12120">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.12120">Lost in the Sauce of Clutter: An Overlooked Gap in Multi-Modal Object Detection</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">32</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-07</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">University of Pennsylvania</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.CV</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.12120">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.12120">Lost in the Sauce of Clutter: An Overlooked Gap in Multi-Modal Object Detection</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">33</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-07</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">MIT</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.AI</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.12118">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.12118">The MIT AI Systems Dataset: Environmental, Compute, and Workload Traces</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">34</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-07</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Purdue University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.RO</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.12058">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.12058">Toward Snake-Like Magnetic Microrobots: Fabrication and Assembly of Rigid-Jointed and Compliant Modular Chains</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">35</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-07</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Northwestern University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.AI</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.12055">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.12055">Faithful Reconstruction of Spectral Line Features in Neural Codecs for Astronomical Foundation Models</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">36</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-07</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">University of Chicago</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.AI</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.12055">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.12055">Faithful Reconstruction of Spectral Line Features in Neural Codecs for Astronomical Foundation Models</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">37</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-07</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">MIT</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.LG</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.11962">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.11962">Computing an Accuracy-Complexity Tradeoff Frontier of Sum-of-Rules Models</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">38</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-07</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Stanford University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.AI</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.11961">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.11961">Debugging Tools for Reward Misalignment</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">39</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-07</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Brown University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.AI</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.11961">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.11961">Debugging Tools for Reward Misalignment</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">40</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-07</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">University of Texas at Austin</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.AI</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.11961">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.11961">Debugging Tools for Reward Misalignment</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">41</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-07</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Stanford University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.CV</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.11712">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.11712">Code Any Shape: Feedforward 3D Program Generation from a Single Image</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">42</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-07</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Johns Hopkins University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.CV</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.11712">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.11712">Code Any Shape: Feedforward 3D Program Generation from a Single Image</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">43</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-07</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">University of Illinois Urbana-Champaign</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.CV</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.11712">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.11712">Code Any Shape: Feedforward 3D Program Generation from a Single Image</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">44</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-07</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Northeastern University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.CL</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.11636">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.11636">Many Benign Errors are Better than A Few Severe Ones: Evaluating Hallucination Severity</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">45</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-07</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">University of Chicago</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.CL</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.11636">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.11636">Many Benign Errors are Better than A Few Severe Ones: Evaluating Hallucination Severity</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">46</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-07</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">North Carolina State University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.LG</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.11626">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.11626">Value Suppression Is Not Evidence of Deletion: Auditing Offline RL Unlearning Against Retained-Data Retraining</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">47</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-07</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Microsoft Research</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.HC</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.11555">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.11555">It Speaks Like Me, but Can It Speak for Me? Curating Mimetic Agents for Delegated Workplace Communication</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">48</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-07</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Stanford University</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.HC</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.11555">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.11555">It Speaks Like Me, but Can It Speak for Me? Curating Mimetic Agents for Delegated Workplace Communication</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">49</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-07</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">University of Illinois Urbana-Champaign</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.HC</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.11555">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.11555">It Speaks Like Me, but Can It Speak for Me? Curating Mimetic Agents for Delegated Workplace Communication</a></p>
+            </div>
+          </div>
+          <div class="publication-item">
+            <span class="item-num">50</span>
+            <div class="publication-content">
+              <div class="post-meta">
+                <span class="meta-text">2026-12-07</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">Microsoft</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-text">cs.HC</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span class="meta-blog"><a href="https://arxiv.org/pdf/2612.11555">PDF</a></span>
+              </div>
+              <p class="publication-title"><a href="https://arxiv.org/abs/2612.11555">It Speaks Like Me, but Can It Speak for Me? Curating Mimetic Agents for Delegated Workplace Communication</a></p>
+            </div>
+          </div>
+        </div>
+
+        <footer class="footnote" id="footnotes">
+          <details class="footnote-details">
+            <summary>Footnotes</summary>
+            <ol>
+              <li>"Recently Published Research Papers" shows up to the 50 most recent arXiv papers; the complete archive is available in data/papers.json.</li>
+              <li>This repository presents a collection of metadata for AI safety courses, research papers and blog posts. All underlying data which the metadata points to is the property of the respective institutions, authors, and publishers. The repository&#x27;s owner does not have a partnership and is likely not acquainted with any of the institutions or individuals within the scope of this repository&#x27;s coverage.</li>
+              <li>The metadata is presented on a best-effort basis, and there is no guarantee for accuracy, comprehensiveness and/or freshness.</li>
+              <li>If a request for correction or a request for removal is needed, then: 1. Open an <a href="https://github.com/gabblinganalyst/ai_safety/issues/new">issue</a>, or 2. Send an email to <a href="mailto:gabblinganalyst@gmail.com">gabblinganalyst@gmail.com</a>.</li>
+            </ol>
+          </details>
+        </footer>
+      </section>
+
+      <section class="footnote appendix-box" id="appendix">
+        <details class="footnote-details">
+          <summary>Appendix</summary>
+          <h3 class="appendix-sub" id="organizations">Organizations</h3>
+          <div class="writers-table-wrap">
+            <table class="writers-table">
+              <thead>
+                <tr><th>#</th><th>Organization</th><th>Type</th><th>Courses</th><th>Papers</th><th>Blogs</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>1</td><td><a href="https://www.mit.edu/">MIT</a></td><td>academic</td><td>2</td><td>22</td><td>0</td></tr>
+                <tr><td>2</td><td>Amazon</td><td>commercial_lab</td><td>0</td><td>19</td><td>0</td></tr>
+                <tr><td>3</td><td><a href="https://www.cmu.edu/">Carnegie Mellon University</a></td><td>academic</td><td>1</td><td>18</td><td>0</td></tr>
+                <tr><td>4</td><td><a href="https://www.stanford.edu/">Stanford University</a></td><td>academic</td><td>2</td><td>16</td><td>0</td></tr>
+                <tr><td>5</td><td>Microsoft</td><td>commercial_lab</td><td>0</td><td>16</td><td>0</td></tr>
+                <tr><td>6</td><td><a href="https://www.northeastern.edu/">Northeastern University</a></td><td>academic</td><td>1</td><td>13</td><td>0</td></tr>
+                <tr><td>7</td><td><a href="https://www.harvard.edu/">Harvard University</a></td><td>academic</td><td>1</td><td>12</td><td>0</td></tr>
+                <tr><td>8</td><td><a href="https://www.columbia.edu/">Columbia University</a></td><td>academic</td><td>2</td><td>10</td><td>0</td></tr>
+                <tr><td>9</td><td><a href="https://deepmind.google/">Google / Google DeepMind</a></td><td>commercial_lab</td><td>0</td><td>11</td><td>0</td></tr>
+                <tr><td>10</td><td><a href="https://www.jhu.edu/">Johns Hopkins University</a></td><td>academic</td><td>2</td><td>9</td><td>0</td></tr>
+                <tr><td>11</td><td><a href="https://illinois.edu/">University of Illinois Urbana-Champaign</a></td><td>academic</td><td>1</td><td>10</td><td>0</td></tr>
+                <tr><td>12</td><td><a href="https://www.utexas.edu/">University of Texas at Austin</a></td><td>academic</td><td>1</td><td>10</td><td>0</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="writers-index-note">See the complete index of organizations <a href="./organizations.html">here</a>.</p>
+
+          <h3 class="appendix-sub" id="course-types">Coverage Summary by Course Type</h3>
+          <div class="writers-table-wrap">
+            <table class="writers-table">
+              <thead>
+                <tr><th>Course Type (7-Value Enum)</th><th>Count</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Non-Executive — Graded Course</td><td>12</td></tr>
+                <tr><td>Non-Executive — Pass/Fail Course</td><td>3</td></tr>
+                <tr><td>Non-Executive — Student Fellowship</td><td>24</td></tr>
+                <tr><td>Non-Executive — Institutional Initiative / Hub</td><td>9</td></tr>
+                <tr><td>Executive — Graded Course</td><td>0</td></tr>
+                <tr><td>Executive — Pass/Fail Course</td><td>1</td></tr>
+                <tr><td>Executive — Non-Credit Workshop</td><td>0</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="writers-index-note">Coverage gaps (no verified standalone public AI safety course URL found): North Carolina State University, Pennsylvania State University.</p>
+
+          <h3 class="appendix-sub" id="ranking-sources">Ranking Sources</h3>
+          <p class="writers-index-note"><strong>Undergraduate:</strong> U.S. News Best Undergraduate CS Programs; Niche Best Colleges for CS in America<br/><strong>Graduate:</strong> U.S. News Best CS Schools; Times Higher Education (THE) World University Rankings by Subject (CS — US); QS World University Rankings by Subject (CS — US)<br/><strong>PhD / Research:</strong> CSRankings (USA); CRA Taulbee Survey / NSF HERD</p>
+
+          <h3 class="appendix-sub" id="agent-channels">Agent &amp; Feed Channels</h3>
+          <ul class="agent-links">
+            <li><a class="agent-pill" href="./feed.xml">Atom 1.0 Feed (feed.xml)</a></li>
+            <li><a class="agent-pill" href="./data/organizations.json">Organizations JSON</a></li>
+            <li><a class="agent-pill" href="./data/courses.json">Courses JSON</a></li>
+            <li><a class="agent-pill" href="./data/papers.json">Papers JSON</a></li>
+            <li><a class="agent-pill" href="./data/blogs.json">Blogs JSON</a></li>
+            <li><a class="agent-pill" href="./llms.txt">LLM Guide (llms.txt)</a></li>
+          </ul>
+        </details>
+      </section>
+    </article>
+  </main>
+</body>
+</html>

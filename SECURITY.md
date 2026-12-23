@@ -2,7 +2,7 @@
 
 ## Scope
 
-This repository contains Markdown (`README.md` / `index.md`) reports and static metadata (`feed.xml`, `data/*.json`, `llms.txt`) generated from publicly available AI safety courses, research papers, and publications. It contains **no** credentials, OAuth tokens, API keys, private subscriber addresses, or runtime server code.
+This repository contains static HTML (`index.html`, `organizations.html`), Markdown (`README.md`), and static metadata (`feed.xml`, `data/*.json`, `llms.txt`) generated from publicly available AI safety courses, research papers, and publications. It contains **no** credentials, OAuth tokens, API keys, private subscriber addresses, or runtime server code.
 
 ## Reporting an Issue
 

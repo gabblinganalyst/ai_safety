@@ -2,7 +2,7 @@
 
 > A collection of metadata for AI safety courses, research papers and blog posts. This collection is meant to be read by people and programmable agents.
 
-Updated: 2026-12-22 15:51:31 SGT
+Updated: 2026-12-23 20:37:50 SGT
 Academic institutions: 45
 Verified offerings: 49
 Coverage gaps: 2
@@ -17,6 +17,7 @@ Blog posts: 0
 - [Blog Posts JSON](https://gabblinganalyst.github.io/ai_safety/data/blogs.json)
 - [Atom 1.0 Feed](https://gabblinganalyst.github.io/ai_safety/feed.xml)
 - [Human Index](https://gabblinganalyst.github.io/ai_safety/)
+- [Organizations Directory](https://gabblinganalyst.github.io/ai_safety/organizations.html)
 
 ## 7-Value Course Type Enum
 

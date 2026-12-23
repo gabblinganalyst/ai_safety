@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="Complete index of organizations tracked in AI Safety." name="description"/>
+  <meta property="og:title" content="Organizations — AI Safety"/>
+  <meta property="og:description" content="Complete index of organizations tracked in AI Safety."/>
+  <meta property="og:url" content="https://gabblinganalyst.github.io/ai_safety/organizations.html"/>
+  <meta property="og:type" content="website"/>
+  <link rel="canonical" href="https://gabblinganalyst.github.io/ai_safety/organizations.html"/>
+  <title>Organizations — AI Safety</title>
+  <link rel="preload" href="./fonts/outfit/Outfit-latin-variable.woff2" as="font" type="font/woff2" crossorigin/>
+  <link href="./gabblinganalyst.jpg" rel="icon" type="image/jpeg"/>
+  <link href="./styles.css" rel="stylesheet"/>
+  <style>
+:root { --muted-grey: #777; }
+.container { max-width: 860px; margin: 0 auto; padding: 1.5rem 1.25rem 2rem; }
+.card {
+  background-color: var(--pure-white);
+  padding: 2rem 2.25rem;
+  margin-bottom: 0;
+  border: 1px solid var(--hairline);
+  border-radius: 6px;
+  box-shadow: none;
+  box-sizing: border-box;
+}
+.card h1 {
+  font-size: 1.65rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.25rem;
+  line-height: 1.2;
+  color: var(--stark-black);
+}
+.metric-label.publication-date {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #777;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.85rem;
+}
+.intro-copy {
+  font-size: 0.98rem;
+  color: #333;
+  margin-bottom: 1.35rem;
+}
+.section-block { margin-top: 1.25rem; }
+.section-header {
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  margin-bottom: 0.65rem;
+  color: var(--stark-black);
+  border-bottom: 1.5px solid rgba(26, 26, 26, 0.15);
+  padding-bottom: 0.3rem;
+}
+.publication-list { display: flex; flex-direction: column; gap: 0.5rem; }
+.publication-item {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 0.85rem 1.05rem;
+  background-color: #ffffff;
+  border: 1px solid rgba(26, 26, 26, 0.13);
+  border-radius: 8px;
+  transition: background-color 0.18s ease, border-color 0.18s ease,
+    box-shadow 0.18s ease;
+}
+.publication-item:hover {
+  background-color: rgba(55, 98, 227, 0.025);
+  border-color: rgba(55, 98, 227, 0.35);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+}
+.item-num {
+  width: 26px;
+  height: 26px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  background: #F4F1EA;
+  border: 1px solid var(--hairline);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #555;
+}
+.publication-content { flex: 1; min-width: 0; }
+.post-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 0.1rem;
+  line-height: 1.2;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: #666;
+}
+.meta-text { font-size: 0.78rem; font-weight: 500; color: #666; }
+.meta-sep { color: #999; user-select: none; }
+.meta-blog a {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: #666;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+.meta-blog a:hover,
+.meta-blog a:active,
+.meta-blog a:focus-visible {
+  color: var(--vibrant-blue);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.publication-title {
+  font-size: 1.02rem;
+  font-weight: 500;
+  line-height: 1.35;
+  margin: 0;
+}
+.publication-title a {
+  color: var(--stark-black);
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+.publication-title a:hover,
+.publication-title a:active,
+.publication-title a:focus-visible {
+  color: var(--vibrant-blue);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.footnote {
+  padding: 0.55rem 0.8rem;
+  border: 1px solid #d8d4ca;
+  border-radius: 6px;
+  background-color: #faf9f6;
+  margin-top: 0.5rem;
+  font-size: 0.74rem;
+  line-height: 1.5;
+  color: #666;
+}
+.footnote-details summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: #555;
+  width: fit-content;
+}
+.footnote-details[open] summary { margin-bottom: 0.4rem; }
+.footnote-details ol {
+  margin: 0;
+  padding-left: 1.15rem;
+  list-style-position: outside;
+}
+.footnote-details li { margin-bottom: 0.25rem; }
+.appendix-box {
+  margin-top: 0.5rem;
+}
+.appendix-sub {
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: #555;
+  margin: 0.7rem 0 0.35rem;
+}
+.appendix-sub:first-of-type { margin-top: 0.2rem; }
+.writers-table-wrap { overflow-x: auto; }
+.writers-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.74rem;
+  color: #666;
+}
+.writers-table th,
+.writers-table td {
+  text-align: left;
+  padding: 0.35rem 0.55rem;
+  border-bottom: 1px solid #ece8df;
+  white-space: nowrap;
+}
+.writers-table th {
+  font-weight: 600;
+  color: #555;
+  background: #f4f1ea;
+}
+.agent-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  list-style: none;
+  margin: 0.35rem 0 0;
+  padding: 0;
+}
+.agent-links li { margin: 0; }
+.agent-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.24rem 0.62rem;
+  border: 1px solid var(--hairline);
+  border-radius: 999px;
+  background: #ffffff;
+  font-size: 0.76rem;
+  font-weight: 500;
+  color: var(--vibrant-blue);
+}
+.agent-pill:hover {
+  border-color: var(--vibrant-blue);
+  background: rgba(55, 98, 227, 0.05);
+}
+.empty-group {
+  color: var(--muted-grey);
+  font-size: 0.9rem;
+  font-style: italic;
+  margin: 0;
+  padding: 0.95rem 1.15rem;
+  border: 1px solid rgba(26, 26, 26, 0.13);
+  border-radius: 8px;
+  background: #ffffff;
+}
+.writers-index-note {
+  margin: 0.55rem 0 0;
+  font-size: 0.74rem;
+  color: #666;
+}
+.back-link {
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--vibrant-blue);
+  text-decoration: none;
+}
+.back-link:hover { text-decoration: underline; }
+@media (max-width: 860px) {
+  .container { padding: 1.25rem 1rem 1.75rem; }
+  .card { padding: 1.5rem 1.5rem; }
+}
+@media (max-width: 640px) {
+  .container { padding: 0.85rem 0.6rem 1.5rem; }
+  .card { padding: 1.15rem 0.9rem; }
+  .card h1 { font-size: 1.3rem; }
+  .publication-item { padding: 0.75rem 0.8rem; gap: 0.65rem; }
+  .publication-title { font-size: 0.94rem; }
+}
+  </style>
+</head>
+<body>
+  <main class="container">
+    <article class="card">
+      <a class="back-link" href="./">&larr; Back to AI Safety</a>
+      <header id="page-header">
+        <h1>Organizations</h1>
+        <div class="metric-label publication-date">Last updated: 2026-12-23 20:37:50 SGT</div>
+        <p class="intro-copy">Complete alphabetical index of academic institutions and research laboratories tracked in AI Safety.</p>
+      </header>
+
+      <section class="section-block" id="organizations-index">
+        <div class="writers-table-wrap">
+          <table class="writers-table">
+            <thead>
+              <tr><th>#</th><th>Organization</th><th>Type</th><th>Courses</th><th>Papers</th><th>Blogs</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>1</td><td>Amazon</td><td>commercial_lab</td><td>0</td><td>19</td><td>0</td></tr>
+                <tr><td>2</td><td>AMD</td><td>commercial_lab</td><td>0</td><td>1</td><td>0</td></tr>
+                <tr><td>3</td><td><a href="https://www.anthropic.com/">Anthropic</a></td><td>commercial_lab</td><td>0</td><td>4</td><td>0</td></tr>
+                <tr><td>4</td><td><a href="https://www.asu.edu/">Arizona State University</a></td><td>academic</td><td>1</td><td>5</td><td>0</td></tr>
+                <tr><td>5</td><td><a href="https://www.bu.edu/">Boston University</a></td><td>academic</td><td>1</td><td>3</td><td>0</td></tr>
+                <tr><td>6</td><td><a href="https://www.brown.edu/">Brown University</a></td><td>academic</td><td>1</td><td>3</td><td>0</td></tr>
+                <tr><td>7</td><td><a href="https://www.caltech.edu/">Caltech</a></td><td>academic</td><td>1</td><td>0</td><td>0</td></tr>
+                <tr><td>8</td><td><a href="https://www.cmu.edu/">Carnegie Mellon University</a></td><td>academic</td><td>1</td><td>18</td><td>0</td></tr>
+                <tr><td>9</td><td><a href="https://www.columbia.edu/">Columbia University</a></td><td>academic</td><td>2</td><td>10</td><td>0</td></tr>
+                <tr><td>10</td><td><a href="https://www.cornell.edu/">Cornell University</a></td><td>academic</td><td>1</td><td>7</td><td>0</td></tr>
+                <tr><td>11</td><td><a href="https://www.duke.edu/">Duke University</a></td><td>academic</td><td>1</td><td>8</td><td>0</td></tr>
+                <tr><td>12</td><td><a href="https://www.gmu.edu/">George Mason University</a></td><td>academic</td><td>1</td><td>4</td><td>0</td></tr>
+                <tr><td>13</td><td><a href="https://www.gatech.edu/">Georgia Institute of Technology</a></td><td>academic</td><td>1</td><td>7</td><td>0</td></tr>
+                <tr><td>14</td><td><a href="https://deepmind.google/">Google / Google DeepMind</a></td><td>commercial_lab</td><td>0</td><td>11</td><td>0</td></tr>
+                <tr><td>15</td><td><a href="https://www.harvard.edu/">Harvard University</a></td><td>academic</td><td>1</td><td>12</td><td>0</td></tr>
+                <tr><td>16</td><td><a href="https://bloomington.iu.edu/">Indiana University Bloomington</a></td><td>academic</td><td>1</td><td>0</td><td>0</td></tr>
+                <tr><td>17</td><td>Intel</td><td>commercial_lab</td><td>0</td><td>2</td><td>0</td></tr>
+                <tr><td>18</td><td><a href="https://www.jhu.edu/">Johns Hopkins University</a></td><td>academic</td><td>2</td><td>9</td><td>0</td></tr>
+                <tr><td>19</td><td>Meta</td><td>commercial_lab</td><td>0</td><td>6</td><td>0</td></tr>
+                <tr><td>20</td><td>Microsoft</td><td>commercial_lab</td><td>0</td><td>16</td><td>0</td></tr>
+                <tr><td>21</td><td>Microsoft Research</td><td>commercial_lab</td><td>0</td><td>7</td><td>0</td></tr>
+                <tr><td>22</td><td><a href="https://www.mit.edu/">MIT</a></td><td>academic</td><td>2</td><td>22</td><td>0</td></tr>
+                <tr><td>23</td><td><a href="https://www.nyu.edu/">New York University</a></td><td>academic</td><td>1</td><td>6</td><td>0</td></tr>
+                <tr><td>24</td><td><a href="https://www.ncsu.edu/">North Carolina State University</a></td><td>academic</td><td>0</td><td>1</td><td>0</td></tr>
+                <tr><td>25</td><td><a href="https://www.northeastern.edu/">Northeastern University</a></td><td>academic</td><td>1</td><td>13</td><td>0</td></tr>
+                <tr><td>26</td><td><a href="https://www.northwestern.edu/">Northwestern University</a></td><td>academic</td><td>1</td><td>3</td><td>0</td></tr>
+                <tr><td>27</td><td>NVIDIA</td><td>commercial_lab</td><td>0</td><td>7</td><td>0</td></tr>
+                <tr><td>28</td><td><a href="https://www.osu.edu/">Ohio State University</a></td><td>academic</td><td>1</td><td>3</td><td>0</td></tr>
+                <tr><td>29</td><td><a href="https://openai.com/">OpenAI</a></td><td>commercial_lab</td><td>0</td><td>0</td><td>0</td></tr>
+                <tr><td>30</td><td><a href="https://www.psu.edu/">Pennsylvania State University</a></td><td>academic</td><td>0</td><td>2</td><td>0</td></tr>
+                <tr><td>31</td><td><a href="https://www.princeton.edu/">Princeton University</a></td><td>academic</td><td>1</td><td>4</td><td>0</td></tr>
+                <tr><td>32</td><td><a href="https://www.purdue.edu/">Purdue University</a></td><td>academic</td><td>1</td><td>3</td><td>0</td></tr>
+                <tr><td>33</td><td>Qualcomm</td><td>commercial_lab</td><td>0</td><td>1</td><td>0</td></tr>
+                <tr><td>34</td><td><a href="https://www.rice.edu/">Rice University</a></td><td>academic</td><td>1</td><td>2</td><td>0</td></tr>
+                <tr><td>35</td><td><a href="https://www.stanford.edu/">Stanford University</a></td><td>academic</td><td>2</td><td>16</td><td>0</td></tr>
+                <tr><td>36</td><td><a href="https://www.stonybrook.edu/">Stony Brook University</a></td><td>academic</td><td>1</td><td>2</td><td>0</td></tr>
+                <tr><td>37</td><td><a href="https://www.berkeley.edu/">UC Berkeley</a></td><td>academic</td><td>2</td><td>6</td><td>0</td></tr>
+                <tr><td>38</td><td><a href="https://uci.edu/">UC Irvine</a></td><td>academic</td><td>1</td><td>0</td><td>0</td></tr>
+                <tr><td>39</td><td><a href="https://www.ucr.edu/">UC Riverside</a></td><td>academic</td><td>1</td><td>0</td><td>0</td></tr>
+                <tr><td>40</td><td><a href="https://ucsd.edu/">UC San Diego</a></td><td>academic</td><td>1</td><td>1</td><td>0</td></tr>
+                <tr><td>41</td><td><a href="https://www.ucsb.edu/">UC Santa Barbara</a></td><td>academic</td><td>1</td><td>1</td><td>0</td></tr>
+                <tr><td>42</td><td><a href="https://www.ucla.edu/">UCLA</a></td><td>academic</td><td>1</td><td>0</td><td>0</td></tr>
+                <tr><td>43</td><td><a href="https://www.unc.edu/">UNC Chapel Hill</a></td><td>academic</td><td>1</td><td>1</td><td>0</td></tr>
+                <tr><td>44</td><td><a href="https://www.uchicago.edu/">University of Chicago</a></td><td>academic</td><td>1</td><td>6</td><td>0</td></tr>
+                <tr><td>45</td><td><a href="https://www.colorado.edu/">University of Colorado Boulder</a></td><td>academic</td><td>1</td><td>2</td><td>0</td></tr>
+                <tr><td>46</td><td><a href="https://illinois.edu/">University of Illinois Urbana-Champaign</a></td><td>academic</td><td>1</td><td>10</td><td>0</td></tr>
+                <tr><td>47</td><td><a href="https://umd.edu/">University of Maryland – College Park</a></td><td>academic</td><td>1</td><td>0</td><td>0</td></tr>
+                <tr><td>48</td><td><a href="https://www.umass.edu/">University of Massachusetts Amherst</a></td><td>academic</td><td>1</td><td>1</td><td>0</td></tr>
+                <tr><td>49</td><td><a href="https://umich.edu/">University of Michigan – Ann Arbor</a></td><td>academic</td><td>1</td><td>1</td><td>0</td></tr>
+                <tr><td>50</td><td><a href="https://www.upenn.edu/">University of Pennsylvania</a></td><td>academic</td><td>2</td><td>7</td><td>0</td></tr>
+                <tr><td>51</td><td><a href="https://www.usc.edu/">University of Southern California</a></td><td>academic</td><td>1</td><td>8</td><td>0</td></tr>
+                <tr><td>52</td><td><a href="https://www.utexas.edu/">University of Texas at Austin</a></td><td>academic</td><td>1</td><td>10</td><td>0</td></tr>
+                <tr><td>53</td><td><a href="https://www.washington.edu/">University of Washington</a></td><td>academic</td><td>1</td><td>7</td><td>0</td></tr>
+                <tr><td>54</td><td><a href="https://www.wisc.edu/">University of Wisconsin – Madison</a></td><td>academic</td><td>1</td><td>0</td><td>0</td></tr>
+                <tr><td>55</td><td><a href="https://www.vt.edu/">Virginia Tech</a></td><td>academic</td><td>1</td><td>6</td><td>0</td></tr>
+                <tr><td>56</td><td><a href="https://www.yale.edu/">Yale University</a></td><td>academic</td><td>1</td><td>2</td><td>0</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+        <footer class="footnote" id="footnotes">
+          <details class="footnote-details">
+            <summary>Footnotes</summary>
+            <ol>
+              <li>"Recently Published Research Papers" shows up to the 50 most recent arXiv papers; the complete archive is available in data/papers.json.</li>
+              <li>This repository presents a collection of metadata for AI safety courses, research papers and blog posts. All underlying data which the metadata points to is the property of the respective institutions, authors, and publishers. The repository&#x27;s owner does not have a partnership and is likely not acquainted with any of the institutions or individuals within the scope of this repository&#x27;s coverage.</li>
+              <li>The metadata is presented on a best-effort basis, and there is no guarantee for accuracy, comprehensiveness and/or freshness.</li>
+              <li>If a request for correction or a request for removal is needed, then: 1. Open an <a href="https://github.com/gabblinganalyst/ai_safety/issues/new">issue</a>, or 2. Send an email to <a href="mailto:gabblinganalyst@gmail.com">gabblinganalyst@gmail.com</a>.</li>
+            </ol>
+          </details>
+        </footer>
+    </article>
+  </main>
+</body>
+</html>
